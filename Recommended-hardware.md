@@ -32,4 +32,10 @@ Good choice, if you:
 <img src="https://cdn3.botland.com.pl/78517-pdt_540/zestaw-complete-starter-kit-z-nanopi-neo-512mb.jpg" width="200">
 
 
+### Raspberry Pi 400
 
+
+### Dell Optiplex 7040 Micro
+
+
+### your chosen laptop
