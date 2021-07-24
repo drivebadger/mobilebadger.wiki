@@ -27,7 +27,7 @@ There are 3 key factors:
 Good choice, if:
 
 - you have plenty of time (eg. you're working with the victim 8h each day)
-- you want to bring (and use) it inside a protected room, without being noticed by anyone
+- you want to bring (and use) it hidden inside a protected area, without being noticed by anyone
 
 <img src="https://cdn3.botland.com.pl/78517-pdt_540/zestaw-complete-starter-kit-z-nanopi-neo-512mb.jpg" width="200">
 
