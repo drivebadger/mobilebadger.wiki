@@ -26,20 +26,11 @@ git clone https://github.com/drivebadger/drivebadger /opt/drivebadger
 - you can also use SVN repositories
 - you can also manually create subdirectories there
 
------
-
-3. Make sure that you cloned everything that you want to use (see our [reference install script](https://github.com/drivebadger/drivebadger/wiki/Install-script) as checklist). So far, you can safely reboot Kali Linux, how many times you need.
-
-4. Open the terminal, execute `sudo su -` to become root, and execute:
+3. Make sure that you cloned everything that you want to use (see our [reference install script](Install-script) as checklist). Then execute:
 
 `cd /opt/drivebadger/setup/mobile && ./install.sh`
 
 This will:
 
-- "arm" your USB device by setting `/etc/rc.drivebadger` script to be run on each boot (even on your own computer, so don't execute this prematurely)
-- enable ssh server to also run automatically after each boot (default password is `kali`)
-- disable graphical mode (operator still can start it manually by running `startx` after boot)
-
-If you don't want to disable graphical mode, execute in the same terminal:
-
-`systemctl set-default graphical.target`
+- install all required external components
+- "arm" your computer by enabling custom rules that intercept events of plugging in USB devices
