@@ -37,7 +37,8 @@ Good choice, if you:
 - the fastest version of Raspberry Pi, with **resolved overheating problem** from Raspberry Pi 4
 - 6-7x better CPU performance than Raspberry Pi 3B or above NanoPi-NEO2
 - 2x USB 3.0 ports + 1x USB 2.0
-- very power-hungry, requires USB power supply with real 3A or more (such power supplies or power banks are quite massive, which can be problematic in the field - choosing an ordinary laptop can be a better option then)
+- **very power-hungry**, requires USB power supply with real 3A or more (such power supplies or power banks are quite massive, which can be problematic in the field - choosing an ordinary laptop can be a better option then)
+- tested with [Anker PowerCore Select 20000 mAh](https://www.x-kom.pl/p/525734-powerbank-anker-powercore-select-20000-mah-2x-usb-30-3a.html) power bank with 3A output (390g weight), works over 20h on idle
 - obviously big
 - 2x HDMI output (for 2 monitors) - assuming that there will be no problem with external HDMI monitors in the attacked place, it's still smaller and lighter than laptop
 - compatible with most Raspberry Pi extensions, including [Pimoroni Blinkt](https://shop.pimoroni.com/products/blinkt) (Mobile Badger can display current activities using customizable color codes on Blinkt)
