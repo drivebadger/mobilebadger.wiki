@@ -34,6 +34,20 @@ Good choice, if you:
 
 ### Raspberry Pi 400
 
+- this is the fastest version of Raspberry Pi, with **resolved overheating problem** from Raspberry Pi 4
+- 6-7x better CPU performance than Raspberry Pi 3B or above NanoPi-NEO2
+- 2x USB 3.0 ports + 1x USB 2.0
+- very power-hungry, requires USB power supply with real 3A or more (such power supplies or power banks are quite massive, which can be problematic in the field - choosing an ordinary laptop can be a better option then)
+- obviously big
+- 2x HDMI output (for 2 monitors) - assuming that there will be no problem with external HDMI monitors in the attacked place, it's still smaller and lighter than laptop
+- compatible with Pimoroni Blinkt
+
+https://shop.pimoroni.com/products/blinkt
+
+<img src="https://www.telepolis.pl/images/2020/11/raspberry-pi-400-klawiatura-i-myszka.jpg" width="200">
+
+
+
 
 ### Dell Optiplex 7040 Micro
 
