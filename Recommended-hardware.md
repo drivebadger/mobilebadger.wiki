@@ -11,7 +11,7 @@ There are 3 key factors:
 
 ## Recommended models
 
-Below you'll find our 3 recommended computer models. If you're looking for recommended external storage devices, see [this page](https://github.com/drivebadger/drivebadger/wiki/Recommended-hardware).
+Below you'll find our 3 recommended computer models. **If you're looking for recommended external storage devices, see [this page](https://github.com/drivebadger/drivebadger/wiki/Recommended-hardware).**
 
 
 ### NanoPi-NEO2 + NanoHat OLED
