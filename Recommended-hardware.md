@@ -24,6 +24,11 @@ There are 3 key factors:
 - price [below $100](https://botland.com.pl/moduly-nanopi/9477-zestaw-complete-starter-kit-z-nanopi-neo-512mb-5904422313432.html)
 - this is [the probable successor](https://botland.com.pl/moduly-nanopi/18849-nanopi-neo3-lts-rk3328-quad-core-13-ghz-2gb-ram-z-obudowa-i-radiatorem-5903351246965.html), **not tested by us yet**
 
+Good choice, if you:
+
+- you have plenty of time (eg. you're working with the victim 8h each day)
+- you want to bring (and use) it inside a protected room, without being noticed by anyone
+
 <img src="https://cdn3.botland.com.pl/78517-pdt_540/zestaw-complete-starter-kit-z-nanopi-neo-512mb.jpg" width="200">
 
 
