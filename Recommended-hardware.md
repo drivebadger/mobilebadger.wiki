@@ -58,9 +58,9 @@ Good choice, if you don't need to hide your equipment, but still need it to be m
 
 Good choice, if you exfiltrate data from mobile devices at your place (instead of in-the-field), especially if you do it at bigger scale (court laboratory etc.).
 
-<img src="https://amso.pl/pol_pl_Dell-Optiplex-7040-Micro-i5-6500T-2-5GHz-16GB-480GB-SSD-Windows-10-Professional-PL-86195_1.jpg" width="300">
+<img src="https://amso.pl/pol_pl_Dell-Optiplex-7040-Micro-i5-6500T-2-5GHz-16GB-480GB-SSD-Windows-10-Professional-PL-86195_1.jpg" width="350">
 
-<img src="https://amso.pl/pol_pl_Dell-Optiplex-7040-Micro-i5-6500T-2-5GHz-16GB-480GB-SSD-Windows-10-Professional-PL-86195_4.jpg" width="300">
+<img src="https://amso.pl/pol_pl_Dell-Optiplex-7040-Micro-i5-6500T-2-5GHz-16GB-480GB-SSD-Windows-10-Professional-PL-86195_4.jpg" width="350">
 
 
 ### your chosen laptop
