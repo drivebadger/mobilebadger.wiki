@@ -20,9 +20,10 @@ There are 3 key factors:
 - small power requirements, works very well with majority of power banks, cheap power supplies etc.
 - 8-line OLED display
 - mini-jack sound output, 3 programmable keys, elegant case - easy to disguise as mp3 player
+- price [below $100](https://botland.com.pl/moduly-nanopi/9477-zestaw-complete-starter-kit-z-nanopi-neo-512mb-5904422313432.html)
+- this is [the probable successor](https://botland.com.pl/moduly-nanopi/18849-nanopi-neo3-lts-rk3328-quad-core-13-ghz-2gb-ram-z-obudowa-i-radiatorem-5903351246965.html), **not tested by us yet**
 
 <img src="https://cdn3.botland.com.pl/78517-pdt_540/zestaw-complete-starter-kit-z-nanopi-neo-512mb.jpg" width="200">
 
 
 
-https://botland.com.pl/moduly-nanopi/9477-zestaw-complete-starter-kit-z-nanopi-neo-512mb-5904422313432.html
