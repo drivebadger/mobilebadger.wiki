@@ -2,7 +2,7 @@ Mobile Badger saves all exfiltrated data:
 - on internal memory card (in some places it is called "fallback storage")
 - on attached USB external drive ("target drive")
 
-### How connected drives are discovered
+## How connected drives are discovered
 
 When an USB Mass Storage device is connected to (or disconnected from) a Linux computer, series of udev events are generated. Particularly there is "add" event for each detected device, and each detected partition. Such events can be intercepted and can eg. run some program, create and start a new systemd service etc.
 
@@ -16,7 +16,32 @@ Mobile Badger works by intercepting such rules and creating ephemeral systemd se
 - closed
 
 
-### Fallback storage
+## `/etc/drivebadger/drives/ignore.list` file
+
+`/etc/drivebadger/drives/ignore.list` file contains list of UUID partition identifiers, one per line (without empty lines), eg:
+
+```
+2021-02-18-17-44-06-00
+2021-02-18-17-16-26-00
+1366-8586
+FFFF-FFFF
+```
+
+Partitions defined in this file will be completely ignored by Mobile Badger.
+
+
+## `/etc/drivebadger/drives/target.list` file
+
+`/etc/drivebadger/drives/target.list` file contains list of UUID partition identifiers, one per line (without empty lines, format as above). Partitions defined in this file will be:
+
+- mounted in `/media/targets/sda1` directory (where "sda1" will be replaced by the actual device identifier)
+- symlinked as `/media/target`
+
+As opposite to Drive Badger persistent partitions, LUKS encryption is not supported here.
+
+
+
+## Fallback storage
 
 
 
