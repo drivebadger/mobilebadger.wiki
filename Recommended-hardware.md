@@ -50,9 +50,17 @@ Good choice, if you don't need to hide your equipment, but still need it to be m
 <img src="https://allegro.stati.pl/AllegroIMG/PRODUCENCI/ANKER/PowerCore-Select-20000/a1-power-bank-anker-powercore-select-20000mah.jpg" width="350">
 
 
-
-
 ### Dell Optiplex 7040 Micro
+
+- this particular model has 6x USB 3.0 ports, external power supply and case small enough to treat it as a mobile device
+- Intel Core i5-6500T CPU gives totally outstanding performance, comparing to the above models
+- price [below $300](https://amso.pl/product-pol-86195-Dell-Optiplex-7040-Micro-i5-6500T-2-5GHz-16GB-480GB-SSD-Windows-10-Professional-PL.html) (without SSD)
+
+Good choice, if you exfiltrate data from mobile devices at your place (instead of in-the-field), especially if you do it at bigger scale (court laboratory etc.).
+
+<img src="https://amso.pl/pol_pl_Dell-Optiplex-7040-Micro-i5-6500T-2-5GHz-16GB-480GB-SSD-Windows-10-Professional-PL-86195_1.jpg" width="200">
+
+<img src="https://amso.pl/pol_pl_Dell-Optiplex-7040-Micro-i5-6500T-2-5GHz-16GB-480GB-SSD-Windows-10-Professional-PL-86195_4.jpg" width="200">
 
 
 ### your chosen laptop
