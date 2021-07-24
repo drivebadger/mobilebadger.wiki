@@ -37,8 +37,20 @@ Partitions defined in this file will be completely ignored by Mobile Badger.
 - mounted in `/media/targets/sda1` directory (where "sda1" will be replaced by the actual device identifier)
 - symlinked as `/media/target`
 
-As opposite to Drive Badger persistent partitions, LUKS encryption is not supported here.
 
+## Additional requirements for target partitions:
+
+1. For best performance, target partitions should be formatted as `ext4`, however it's not required. You can use any Linux-writable filesystem type. However, as opposite to Drive Badger persistent partitions, LUKS encryption is not supported here.
+
+2. Target filesystem has to have already created one of the following directory chains:
+
+```
+.support/.files
+.files/.data
+files/data
+```
+
+If neither of these directory chains is found, then fallback storage will be used.
 
 
 ## Fallback storage
