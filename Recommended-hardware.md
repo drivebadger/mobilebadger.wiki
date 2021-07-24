@@ -19,7 +19,7 @@ There are 3 key factors:
 - only 512 MB RAM, which limits any possible future functionalities, eg. image recognition
 - small power requirements, works very well with majority of power banks, cheap power supplies etc.
 - uses customized version of Ubuntu 16.04 LTS
-- 8-line OLED display
+- 8-line OLED display, that shows current activities
 - mini-jack sound output, 3 programmable keys, elegant case - easy to disguise as mp3 player
 - price [below $100](https://botland.com.pl/moduly-nanopi/9477-zestaw-complete-starter-kit-z-nanopi-neo-512mb-5904422313432.html)
 - this is [the probable successor](https://botland.com.pl/moduly-nanopi/18849-nanopi-neo3-lts-rk3328-quad-core-13-ghz-2gb-ram-z-obudowa-i-radiatorem-5903351246965.html), **not tested by us yet**
