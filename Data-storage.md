@@ -52,7 +52,7 @@ files/data
 
 Exfiltrated data is then saved to eg. `/media/target/.files/.data/20210723/$deviceserial` subdirectory.
 
-If neither of these directory chains is found, then fallback storage will be used. This is a kind of "security by obscurity" mechanism, that prevents accidential showing names and serial numbers of exfiltrated devices, when someone accidentally attached your target drive to inspect its contents. You can put eg. some movies or mp3 files inside its root directory, while `.files` directory will be hidden by many file managers.
+If neither of these directory chains is found, then fallback storage will be used. This is a kind of "security by obscurity" mechanism, that at least prevents accidential showing names and serial numbers of exfiltrated devices, when someone accidentally attached your target drive to inspect its contents. You can put eg. some movies or mp3 files inside its root directory, while `.files` directory will be hidden by many file managers.
 
 
 ## Can Drive Badger Kali persistent partitions can be used with Mobile Badger?
