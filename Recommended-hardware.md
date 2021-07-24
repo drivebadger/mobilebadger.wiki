@@ -45,7 +45,7 @@ Good choice, if you:
 
 <img src="https://www.telepolis.pl/images/2020/11/raspberry-pi-400-klawiatura-i-myszka.jpg" width="450">
 
-<img src="https://allegro.stati.pl/AllegroIMG/PRODUCENCI/ANKER/PowerCore-Select-20000/a1-power-bank-anker-powercore-select-20000mah.jpg" width="200">
+<img src="https://allegro.stati.pl/AllegroIMG/PRODUCENCI/ANKER/PowerCore-Select-20000/a1-power-bank-anker-powercore-select-20000mah.jpg" width="350">
 
 
 
