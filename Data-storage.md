@@ -39,7 +39,7 @@ Partitions defined in this file will be completely ignored by Mobile Badger.
 
 If you connect many target drives simultaneously:
 
-- only the last one will be used
+- only the last connected one will be used
 - disconnecting **any** of them will revert `/media/target` symlink to fallback storage
 
 
