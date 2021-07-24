@@ -42,6 +42,8 @@ If you connect many target drives simultaneously:
 - only the last connected one will be used
 - disconnecting **any** of them will revert `/media/target` symlink to fallback storage
 
+To fix it, just disconnect your chosen target drive, wait 10 seconds and connect it again.
+
 
 ## Additional requirements for target partitions:
 
@@ -55,7 +57,7 @@ If you connect many target drives simultaneously:
 files/data
 ```
 
-Exfiltrated data is then saved to eg. `/media/target/.files/.data/20210723/$deviceserial` subdirectory.
+Exfiltrated data is then saved to eg. `/media/target/.files/.data/20210723/$deviceserial/$partition` subdirectory.
 
 If neither of these directory chains is found, then fallback storage will be used. This is a kind of "security by obscurity" mechanism, that at least prevents accidential showing names and serial numbers of exfiltrated devices, when someone accidentally attached your target drive to quickly inspect its contents. You can put eg. some movies or mp3 files inside its root directory, while `.files` directory will be hidden by many file managers.
 
@@ -72,3 +74,10 @@ Drive Badger device contains 3 partitions (or more):
 
 ## Fallback storage
 
+When:
+
+- no target drive is connected
+- any previously active target drive was disconnected
+- target drive doesn't contain any of required directories
+
+then all exfiltrated data are saved to internal memory card or hard drive (depending on [your chosen hardware](Recommended-hardware)), in eg. `/media/fallback/20210723/$deviceserial/$partition` subdirectory.
