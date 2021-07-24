@@ -4,6 +4,25 @@ Mobile Badger can be run on any hardware, that has 2 working USB ports - from Ra
 
 There are 3 key factors:
 
-- power (consumption, stability on not enough power)
+- power (consumption, stability on not enough power, cooperation with power banks)
 - general CPU and I/O performance
 - number of available USB 3.0 (or newer) ports
+
+
+## Recommended models
+
+### NanoPi-NEO2 + NanoHat OLED
+
+- **absolutely the smallest one**
+- slow data transfers
+- only USB 2.0 ports
+- only 512 MB RAM, which limits any possible future functionalities, eg. image recognition
+- small power requirements, works very well with majority of power banks, cheap power supplies etc.
+- 8-line OLED display
+- mini-jack sound output, 3 programmable keys, elegant case - easy to disguise as mp3 player
+
+<img src="https://cdn3.botland.com.pl/78517-pdt_540/zestaw-complete-starter-kit-z-nanopi-neo-512mb.jpg" width="200">
+
+
+
+https://botland.com.pl/moduly-nanopi/9477-zestaw-complete-starter-kit-z-nanopi-neo-512mb-5904422313432.html
