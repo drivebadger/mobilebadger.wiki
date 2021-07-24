@@ -13,7 +13,7 @@ There are 3 key factors:
 
 ### NanoPi-NEO2 + NanoHat OLED
 
-- **absolutely the smallest one**
+- **absolutely the smallest one** (just 40 x 40 mm)
 - slow data transfers
 - only USB 2.0 ports
 - only 512 MB RAM, which limits any possible future functionalities, eg. image recognition
