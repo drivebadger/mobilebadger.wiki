@@ -41,6 +41,7 @@ Good choice, if:
 - tested with [Anker PowerCore Select 20000 mAh](https://www.x-kom.pl/p/525734-powerbank-anker-powercore-select-20000-mah-2x-usb-30-3a.html) power bank with 3A output (390g weight), works over 20h on idle
 - 2x HDMI output (for 2 monitors) - assuming that there will be no problem with external HDMI monitors in the attacked place, it's still smaller, lighter and way less expensive than dedicated laptop
 - compatible with most Raspberry Pi extensions, including [Pimoroni Blinkt](https://shop.pimoroni.com/products/blinkt) (Mobile Badger can display current activities using customizable color codes on Blinkt)
+- uses either Raspbian Buster or Ubuntu 20.04 LTS for ARM (both 32 and 64 bit versions)
 - price [below $100](https://botland.com.pl/raspberry-pi-400/17918-raspberry-pi-400-us-wifi-dualband-bluetooth-4gb-ram-18ghz-728886755028.html)
 
 Good choice, if you don't need to hide your equipment, but still need it to be mobile.
