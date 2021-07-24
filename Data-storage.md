@@ -37,6 +37,11 @@ Partitions defined in this file will be completely ignored by Mobile Badger.
 - mounted in `/media/targets/sda1` directory (where "sda1" will be replaced by the actual device identifier)
 - symlinked as `/media/target`
 
+If you connect many target drives simultaneously:
+
+- only the last one will be used
+- disconnecting **any** of them will revert `/media/target` symlink to fallback storage
+
 
 ## Additional requirements for target partitions:
 
