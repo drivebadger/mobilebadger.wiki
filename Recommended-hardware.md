@@ -24,7 +24,7 @@ Below you'll find our 3 recommended computer models. **If you're looking for rec
 - uses customized version of Ubuntu 16.04 LTS
 - 8-line OLED display, showing current activities
 - mini-jack sound output, 3 programmable keys, elegant case - easy to disguise as mp3 player
-- price [below $100](https://botland.com.pl/moduly-nanopi/9477-zestaw-complete-starter-kit-z-nanopi-neo-512mb-5904422313432.html)
+- price [below $75](https://botland.com.pl/moduly-nanopi/9477-zestaw-complete-starter-kit-z-nanopi-neo-512mb-5904422313432.html)
 - this is [the probable successor](https://botland.com.pl/moduly-nanopi/18849-nanopi-neo3-lts-rk3328-quad-core-13-ghz-2gb-ram-z-obudowa-i-radiatorem-5903351246965.html), **not tested by us yet**
 
 Good choice, if:
