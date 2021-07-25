@@ -21,10 +21,20 @@ Unlike many tools from IT security area, Mobile Badger is not a Proof-of-Concept
 
 The purpose of both Drive Badger and Mobile Badger is to **change the economics of covert data exfiltration attacks - make them more affordable**, by reducing the overall risk of the operation, and also by lowering the entry threshold for the attack operator.
 
-## Stay current
 
-- [news](https://github.com/drivebadger/drivebadger/wiki/News)
-- [project roadmap](https://github.com/drivebadger/drivebadger/wiki/Roadmap)
+## Further reading
+
+Is Drive Badger for me?
+
+- [Why ever use Drive Badger? This can be done manually, or by ad-hoc script.](https://github.com/drivebadger/drivebadger/wiki/Frequently-Asked-Questions-(beginner))
+- [Legal and risk-related questions: when using Drive Badger is legal?](https://github.com/drivebadger/drivebadger/wiki/Frequently-Asked-Questions-(legal))
+- Before you buy anything - recommended hardware for [Drive Badger](https://github.com/drivebadger/drivebadger/wiki/Recommended-hardware) and [Mobile Badger](https://github.com/drivebadger/mobilebadger/wiki/Recommended-hardware)...
+- [Installation manual](https://github.com/drivebadger/mobilebadger/wiki/Installing) and [ready to use install script](https://github.com/drivebadger/mobilebadger/wiki/Install-script).
+
+I want to stay current...
+
+- [News](https://github.com/drivebadger/drivebadger/wiki/News)
+- [Project roadmap](https://github.com/drivebadger/drivebadger/wiki/Roadmap)
 
 
 ## Legal information
