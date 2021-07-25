@@ -1,6 +1,6 @@
 Mobile Badger saves all exfiltrated data:
-- on internal memory card (in some places it is called "fallback storage")
-- on attached USB external drive ("target drive")
+- on internal memory card (or hard drive, depending on chosen hardware - it is later called "fallback storage")
+- on attached USB external drive (later called "target drive")
 
 ## How connected drives are discovered
 
