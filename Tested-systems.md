@@ -1,4 +1,4 @@
-Mobile Badger was tested on the following hardware:
+Mobile Badger was tested on the following hardware and operating systems:
 
 | Class   | Internal device model   | Name          | OS version | Comments  |
 | ------- | ----------------------- | ------------- | ---------- | --------- |
