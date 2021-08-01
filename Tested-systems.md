@@ -9,3 +9,9 @@ Mobile Badger was tested on the following hardware and operating systems:
 | tablet | GT-P7100 | Samsung Galaxy Tab 10.1v (2011) | Android 4.0.4 | |
 |  | SM-T590 | Samsung Galaxy Tab A (2018, 10.5) | Android 10 | bug: often goes into PTP mode instead of MTP |
 | photo camera | | Nikon P900 | | PTP-only |
+
+# Incompatible systems
+
+| Class   | Internal device model   | Name          | OS version | Comments  |
+| ------- | ----------------------- | ------------- | ---------- | --------- |
+| phone | LT26i | Sony XPeria S | Android 4.1.2 | MTP/PTP not working, custom software required |
