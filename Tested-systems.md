@@ -6,7 +6,7 @@ Mobile Badger was tested on the following hardware and operating systems:
 |  | XT2129-2 | Motorola G30 | Android 11 | |
 |  | MEG7 | Xiaomi Redmi 5 Plus | Android 8.1 | |
 |  | | Microsoft Lumia 640 XL Dual SIM | Windows Phone 8.1 Update 2 | MTP-only |
-|  | | Nokia 6220 Classic (2008) | Symbian 9.3 | PTP-only |
+|  | | Nokia 6220 Classic (2008) | Symbian 9.3 | PTP-only, problem with model identification, but works |
 | tablet | GT-P7100 | Samsung Galaxy Tab 10.1v (2011) | Android 4.0.4 | |
 |  | SM-T590 | Samsung Galaxy Tab A (2018, 10.5) | Android 10 | bug: often goes into PTP mode instead of MTP |
 | photo camera | | Nikon P900 | | PTP-only |
