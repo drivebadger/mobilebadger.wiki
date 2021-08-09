@@ -17,3 +17,5 @@ Mobile Badger was tested on the following hardware and operating systems:
 | Class   | Internal device model   | Name          | OS version | Comments  |
 | ------- | ----------------------- | ------------- | ---------- | --------- |
 | phone | LT26i | Sony XPeria S | Android 4.1.2 | MTP/PTP not working, custom software required |
+|  | SQN100-3 | BlackBerry Q10 | BlackBerry 10 OS (10.3.3) | MSC not compatible with current kernels |
+|  | STL100-1 | BlackBerry Z10 | BlackBerry 10 OS (10.3.2) | MSC not compatible with current kernels |
