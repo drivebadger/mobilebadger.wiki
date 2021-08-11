@@ -2,7 +2,8 @@ Mobile Badger was tested on the following hardware and operating systems:
 
 | Class   | Internal device model   | Name          | OS version | Comments  |
 | ------- | ----------------------- | ------------- | ---------- | --------- |
-| phone | XT1955-4 | Motorola G7 Power | Android 10 | |
+| phone | A1778 | Apple iPhone 7 | iOS 14.7.1 | iOS 14-only, see below |
+|  | XT1955-4 | Motorola G7 Power | Android 10 | |
 |  | XT2129-2 | Motorola G30 | Android 11 | |
 |  | MEG7 | Xiaomi Redmi 5 Plus | Android 8.1 | |
 |  | | Microsoft Lumia 640 XL Dual SIM | Windows Phone 8.1 Update 2 | MTP-only |
@@ -17,5 +18,6 @@ Mobile Badger was tested on the following hardware and operating systems:
 | Class   | Internal device model   | Name          | OS version | Comments  |
 | ------- | ----------------------- | ------------- | ---------- | --------- |
 | phone | LT26i | Sony XPeria S | Android 4.1.2 | MTP/PTP not working, custom software required |
+|  | A1778 | Apple iPhone 7 | iOS 13.1-13.2.2 | PTP manifest is read properly, but then photo transfer fails |
 |  | SQN100-3 | BlackBerry Q10 | BlackBerry 10 OS (10.3.3) | MSC not compatible with current kernels |
 |  | STL100-1 | BlackBerry Z10 | BlackBerry 10 OS (10.3.2) | MSC not compatible with current kernels |
