@@ -19,8 +19,8 @@ Mobile Badger was tested on the following hardware and operating systems:
 | Class   | Internal device model   | Name          | OS version | Comments  |
 | ------- | ----------------------- | ------------- | ---------- | --------- |
 | phone | A1778 | Apple iPhone 7 | iOS 13.1-13.2.2 | PTP manifest is read properly, but then photo transfer fails |
+|  |  | BlackBerry PlayBook | BlackBerry PlayBook OS (QNX) 2.1.0.1917 | identifies as MTP device, but is not compatible with current kernels |
 |  | SQN100-3 | BlackBerry Q10 | BlackBerry 10 OS (10.3.3) | MSC not compatible with current kernels |
 |  | STL100-1 | BlackBerry Z10 | BlackBerry 10 OS (10.3.2) | MSC not compatible with current kernels |
-|  |  | BlackBerry PlayBook | BlackBerry PlayBook OS (QNX) 2.1.0.1917 | identifies as MTP device, but is not compatible with current kernels |
 |  | GT-S6500D | Samsung Galaxy Mini 2 | Android 2.3.6 | custom software required |
 |  | LT26i | Sony XPeria S | Android 4.1.2 | MTP/PTP not working, custom software required |
