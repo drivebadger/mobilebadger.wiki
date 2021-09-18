@@ -6,3 +6,16 @@ However, there is a way to control its activities - it supports some LED/LCD dis
 - Pimoroni Blinkt! (for Raspberry Pi devices)
 
 [Here](https://github.com/drivebadger/ext-mobile-drivers) you will find a repository containing the current list of drivers, along with their documentation.
+
+## The idea
+
+Data exfiltration takes time, especially when run on relatively slow device, instead on a normal computer. Therefore it is crucial to know, what is actually happening with this device:
+
+- was the attached target drive properly recognized?
+- was the user drive properly recognized, decrypted, copied etc.?
+- any other important events?
+
+The easiest way to handle this, especially in the field use, is to use simple LED interface, that will show such event using multiple LED colors.
+
+## Global and per-partition events
+
