@@ -22,7 +22,7 @@ Below you'll find our 3 recommended computer models. **If you're looking for rec
 - only 512 MB RAM, which limits any possible future functionalities, eg. image recognition
 - small power requirements, works very well with majority of power banks, cheap power supplies etc.
 - uses customized version of Ubuntu 16.04 LTS
-- 8-line OLED display, showing current activities
+- 8-line OLED display, [showing current activities](Events-display)
 - mini-jack sound output, 3 programmable keys, elegant case - easy to disguise as mp3 player
 - price [below $75](https://botland.com.pl/moduly-nanopi/9477-zestaw-complete-starter-kit-z-nanopi-neo-512mb-5904422313432.html)
 - this is [the probable successor](https://botland.com.pl/moduly-nanopi/18849-nanopi-neo3-lts-rk3328-quad-core-13-ghz-2gb-ram-z-obudowa-i-radiatorem-5903351246965.html), **not tested by us yet**
@@ -43,7 +43,7 @@ Good choice, if:
 - **very power-hungry**, requires USB power supply with real 3A or more (such power supplies or power banks are quite massive, which can be problematic in the field - choosing an ordinary laptop can be a better option then)
 - tested with [Anker PowerCore Select 20000 mAh](https://www.x-kom.pl/p/525734-powerbank-anker-powercore-select-20000-mah-2x-usb-30-3a.html) power bank with 3A output (390g weight), works over 20h on idle
 - 2x HDMI output (for 2 monitors) - assuming that there will be no problem with external HDMI monitors in the attacked place, it's still smaller, lighter and way less expensive than dedicated laptop
-- compatible with most Raspberry Pi extensions, including [Pimoroni Blinkt](https://shop.pimoroni.com/products/blinkt) (Mobile Badger can display current activities using customizable color codes on Blinkt - so monitor is not required)
+- compatible with most Raspberry Pi extensions, including [Pimoroni Blinkt](https://shop.pimoroni.com/products/blinkt) (Mobile Badger can [display current activities](Events-display) using customizable color codes on Blinkt - so monitor is not required)
 - uses either Raspbian Buster or Ubuntu 20.04 LTS for ARM (both 32 and 64 bit versions)
 - price [below $100](https://botland.com.pl/raspberry-pi-400/17918-raspberry-pi-400-us-wifi-dualband-bluetooth-4gb-ram-18ghz-728886755028.html)
 
