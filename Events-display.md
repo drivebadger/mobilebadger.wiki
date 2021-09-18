@@ -17,7 +17,7 @@ Data exfiltration takes time, especially when run on relatively slow device, ins
 
 The easiest way to handle this, especially in the field use, is to use simple LED interface, that will show such event using multiple LED colors, eg.:
 
-<img src="https://m.media-amazon.com/images/I/710Azn2ePJL._AC_SL1024_.jpg" width="450">
+<img src="https://m.media-amazon.com/images/I/710Azn2ePJL._AC_SL1024_.jpg" width="300">
 
 
 ## Global and per-partition events
