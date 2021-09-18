@@ -23,3 +23,11 @@ The easiest way to handle this, especially in the field use, is to use simple LE
 
 ## Global and per-partition events
 
+There are a few types of events:
+
+- global events (ready, shutdown etc.)
+- events regarding target drives (partition UUID registered in `/etc/drivebadger/drives/target.list` file)
+- events regarding MTP/PTP devices
+- events linked to partition numbers
+
+Global events, and events related to target drives
