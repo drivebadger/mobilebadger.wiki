@@ -21,7 +21,7 @@ git clone https://github.com/drivebadger/drivebadger /opt/drivebadger
 
 2. Now you need to clone all chosen Drive Badger [configuration repositories](https://github.com/drivebadger/drivebadger/wiki/Configuration-repositories) and [hook repositories](https://github.com/drivebadger/drivebadger/wiki/Hook-repositories) into respectively `/opt/drivebadger/config` and `/opt/drivebadger/hooks` directories:
 
-- this includes also your own (or 3rd party) repositories outside [github.com/drivebadger namespace](https://github.com/drivebadger)
+- this includes also your own (or 3rd party) repositories outside [github.com/drivebadger](https://github.com/drivebadger) namespace
 - for Github private repositories, see scripts inside `/opt/drivebadger/internal/git` directory - you can use them to setup deployment keys, to update everything using `/opt/drivebadger/update.sh` script next time
 - you can also use SVN repositories
 - you can also manually create subdirectories there
