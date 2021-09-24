@@ -14,7 +14,7 @@ There are 3 key factors:
 Below you'll find our 3 recommended computer models. **If you're looking for recommended external storage devices, go to [this page](https://github.com/drivebadger/drivebadger/wiki/Recommended-hardware) instead.**
 
 
-### NanoPi-NEO2 + NanoHat OLED
+### [NanoPi-NEO2](http://wiki.friendlyarm.com/wiki/index.php/NanoPi_NEO2) + [BakeBit NanoHat OLED](http://wiki.friendlyarm.com/wiki/index.php/NanoHat_OLED)
 
 - **absolutely the smallest one** (just 40 x 40 mm)
 - slow data transfers - general performance similar to Raspberry Pi 3B
