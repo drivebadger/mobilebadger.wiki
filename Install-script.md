@@ -21,10 +21,10 @@ git clone https://github.com/drivebadger/exclude-software /opt/drivebadger/confi
 git clone https://github.com/drivebadger/exclude-devel /opt/drivebadger/config/exclude-devel
 git clone https://github.com/drivebadger/exclude-user /opt/drivebadger/config/exclude-user
 git clone https://github.com/drivebadger/exclude-erp /opt/drivebadger/config/exclude-erp
+git clone https://github.com/drivebadger/ignore-known /opt/drivebadger/config/ignore-known
+git clone https://github.com/drivebadger/target-demo /opt/drivebadger/config/target-demo
 git clone https://github.com/drivebadger/ext-mobile-drivers /opt/drivebadger/external/ext-mobile-drivers
 git clone https://github.com/drivebadger/ext-veracrypt /opt/drivebadger/external/ext-veracrypt
-git clone https://github.com/drivebadger/ignore-known /opt/drivebadger/external/ignore-known
-git clone https://github.com/drivebadger/target-demo /opt/drivebadger/external/target-demo
 
 # make sure that these are all repositories you need, and then continue...
 
