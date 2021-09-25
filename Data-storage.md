@@ -82,9 +82,9 @@ If neither of these directory chains is found, then fallback storage will be use
 Yes, but only unencrypted ones. LUKS encryption is not supported.
 
 Drive Badger device contains 3 partitions (or more):
-- the first 2 are standard Kali Linux partitions - their UUIDs should be added to `/etc/drivebadger/drives/ignore.list` file
-- third partition (or in general, partition labeled `persistence`) should be added to `/etc/drivebadger/drives/target.list` file
-- if you created additional partitions (encrypted or not), their UUIDs should also be added to `/etc/drivebadger/drives/ignore.list` file
+- the first 2 are standard Kali Linux partitions - their UUIDs should be added to `ignore.uuid` file
+- third partition (or in general, partition labeled `persistence`) should be added to `target.uuid` file
+- if you created additional partitions (encrypted or not), their UUIDs should also be added to `ignore.uuid` file
 
 
 ## Fallback storage
