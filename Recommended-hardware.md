@@ -25,7 +25,7 @@ Below you'll find our 3 recommended computer models. **If you're looking for rec
 - 8-line OLED display, [showing current activities](Events-display)
 - mini-jack sound output, 3 programmable keys, elegant case - easy to disguise as mp3 player
 - price [below $75](https://botland.com.pl/moduly-nanopi/9477-zestaw-complete-starter-kit-z-nanopi-neo-512mb-5904422313432.html)
-- this is [the probable successor](https://botland.com.pl/moduly-nanopi/18849-nanopi-neo3-lts-rk3328-quad-core-13-ghz-2gb-ram-z-obudowa-i-radiatorem-5903351246965.html), **not tested by us yet**
+- this is [the probable successor](https://kamami.pl/nano-pi-board/580478-nanopi-neo3-minikomputer-z-procesorem-rockchip-rk3328-i-2gb-ram.html), with only 1x USB 3.0 port, 2 GB RAM, faster CPU, uses customized version of Ubuntu 20.04 LTS, unfortunately without any display
 
 Good choice, if:
 
