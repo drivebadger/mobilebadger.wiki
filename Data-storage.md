@@ -19,9 +19,9 @@ Mobile Badger works by intercepting such rules and creating ephemeral systemd se
 - closed
 
 
-## `/etc/drivebadger/drives/ignore.list` file
+## `ignore.uuid` files
 
-`/etc/drivebadger/drives/ignore.list` file contains list of UUID partition identifiers, one per line (without empty lines), eg:
+`ignore.uuid` files (provided via [configuration repositories](https://github.com/drivebadger/drivebadger/wiki/Configuration-repositories)) contain lists of UUID partition identifiers, one per line, eg:
 
 ```
 2021-02-18-17-44-06-00
@@ -30,12 +30,17 @@ Mobile Badger works by intercepting such rules and creating ephemeral systemd se
 FFFF-FFFF
 ```
 
-Partitions defined in this file will be completely ignored by Mobile Badger.
+Partitions defined in these files will be completely ignored by Mobile Badger.
+
+There are 2 example repositories with `ignore.uuid` files:
+
+- [ignore-known](https://github.com/drivebadger/ignore-known) - list of real, well-known UUIDs of Kali Linux Live partitions
+- [target-demo](https://github.com/drivebadger/target-demo) - demo repository, showing how to configure your own devices
 
 
-## `/etc/drivebadger/drives/target.list` file
+## `target.uuid` files
 
-`/etc/drivebadger/drives/target.list` file contains list of UUID partition identifiers, one per line (without empty lines, format as above). Partitions defined in this file will be:
+`target.uuid` files contain lists of UUID partition identifiers, one per line. Partitions defined in this file will be:
 
 - mounted in `/media/targets/sda1` directory (where "sda1" will be replaced by the actual device identifier)
 - symlinked as `/media/target`
@@ -46,6 +51,13 @@ If you connect many target drives simultaneously:
 - disconnecting **any** of them will revert `/media/target` symlink to fallback storage
 
 To fix it, just disconnect your chosen target drive, wait 10 seconds and connect it again.
+
+
+## `rebuild-uuid-lists.sh` script
+
+`ignore.uuid` and `target.uuid` files are not used directly - instead, after each Git update (or other update operation), all such files are processed by `/opt/drivebadger/internal/mobile/rebuild-uuid-lists.sh` script, which generates temporary files, without comments and empty lines.
+
+If you deploy updates to your Mobile Badger devices other way, than by executing `/opt/drivebadger/update.sh` script, you need to remember about executing `rebuild-uuid-lists.sh` at the end.
 
 
 ## Additional requirements for target partitions:
