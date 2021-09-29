@@ -9,7 +9,7 @@ However, there is a way to control its activities - it supports some LED/LCD dis
 
 [Here](https://github.com/drivebadger/ext-mobile-drivers) you will find a repository containing the current list of drivers, along with their documentation.
 
-Support for at least 4 more display devices is planned.
+Support for at least 4 more display devices is planned. Stay tuned for updates.
 
 ## The idea
 
