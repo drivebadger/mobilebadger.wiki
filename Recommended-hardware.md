@@ -14,7 +14,7 @@ There are 3 key factors:
 Below you'll find our 3 recommended computer models. **If you're looking for recommended external storage devices, go to [this page](https://github.com/drivebadger/drivebadger/wiki/Recommended-hardware) instead.**
 
 
-### [NanoPi-NEO2](http://wiki.friendlyarm.com/wiki/index.php/NanoPi_NEO2) + [BakeBit NanoHat OLED](http://wiki.friendlyarm.com/wiki/index.php/NanoHat_OLED)
+### For concealed use: [NanoPi-NEO2](http://wiki.friendlyarm.com/wiki/index.php/NanoPi_NEO2) + [BakeBit NanoHat OLED](http://wiki.friendlyarm.com/wiki/index.php/NanoHat_OLED)
 
 - **absolutely the smallest one** (just 40 x 40 mm)
 - slow data transfers - general performance similar to Raspberry Pi 3B
@@ -35,7 +35,7 @@ Good choice, if:
 <img src="https://cdn3.botland.com.pl/78517-pdt_540/zestaw-complete-starter-kit-z-nanopi-neo-512mb.jpg" width="200">
 
 
-### Raspberry Pi 400
+### For mobile, but explicit use: Raspberry Pi 400
 
 - the fastest version of Raspberry Pi, with **resolved overheating problem** from Raspberry Pi 4
 - 6-7x better CPU performance than Raspberry Pi 3B or above NanoPi-NEO2
@@ -54,7 +54,7 @@ Good choice, if:
 <img src="https://allegro.stati.pl/AllegroIMG/PRODUCENCI/ANKER/PowerCore-Select-20000/a1-power-bank-anker-powercore-select-20000mah.jpg" width="350">
 
 
-### Dell Optiplex 7040 Micro
+### For stationary use: Dell Optiplex 7040 Micro
 
 - this particular model has 6x USB 3.0 ports, external power supply and case small enough to treat it as a mobile device
 - Intel Core i5-6500T CPU gives totally outstanding performance, comparing to the above models
