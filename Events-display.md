@@ -2,6 +2,7 @@ Mobile Badger is designed to run in full headless mode (without monitor, and wit
 
 However, there is a way to control its activities - it supports some LED/LCD displays:
 
+- [Adafruit PiTFT 2.2/2.8 inch LCD](https://learn.adafruit.com/adafruit-2-2-pitft-hat-320-240-primary-display-for-raspberry-pi) (for Raspberry Pi devices)
 - Bakebit NanoHat OLED (for [NanoPi-NEO2](Recommended-hardware#nanopi-neo2--nanohat-oled) devices)
 - [Pimoroni Blinkt!](https://shop.pimoroni.com/products/blinkt) (for [Raspberry Pi](Recommended-hardware#raspberry-pi-400) devices)
 - [Pimoroni Scroll HAT Mini](https://shop.pimoroni.com/products/scroll-hat-mini) (for Raspberry Pi devices)
@@ -10,7 +11,7 @@ However, there is a way to control its activities - it supports some LED/LCD dis
 
 [Here](https://github.com/drivebadger/ext-mobile-drivers) you will find a repository containing the current list of drivers, along with their documentation.
 
-Support for at least 3 more display devices is planned. Stay tuned for updates.
+Support for at least 2 more display devices is planned. Stay tuned for updates.
 
 ## The idea
 
