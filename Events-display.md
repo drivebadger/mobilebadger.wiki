@@ -1,17 +1,20 @@
 Mobile Badger is designed to run in full headless mode (without monitor, and without auto-logging on local console).
 
-However, there is a way to control its activities - it supports some LED/LCD displays:
+However, there is a way to control its activities - it supports various LED/LCD displays:
 
-- [Adafruit PiTFT 2.2/2.8 inch LCD](https://learn.adafruit.com/adafruit-2-2-pitft-hat-320-240-primary-display-for-raspberry-pi) (for Raspberry Pi devices)
-- Bakebit NanoHat OLED (for [NanoPi-NEO2](Recommended-hardware#nanopi-neo2--nanohat-oled) devices)
-- [Pimoroni Blinkt!](https://shop.pimoroni.com/products/blinkt) (for [Raspberry Pi](Recommended-hardware#raspberry-pi-400) devices)
-- [Pimoroni Scroll HAT Mini](https://shop.pimoroni.com/products/scroll-hat-mini) (for Raspberry Pi devices)
-- [Waveshare 1.44inch LCD HAT](https://www.waveshare.com/1.44inch-lcd-hat.htm) (for Raspberry Pi devices)
-- [Waveshare RGB LED HAT](https://www.waveshare.com/rgb-led-hat.htm) (for Raspberry Pi devices)
+| Device model(s) | Installing | Notes |
+| --------------- | ---------- | ----- |
+| [Adafruit PiTFT 2.2/2.8 inch LCD](https://learn.adafruit.com/adafruit-2-2-pitft-hat-320-240-primary-display-for-raspberry-pi) | [manual](https://github.com/drivebadger/ext-mobile-drivers/tree/master/adafruit-pitft-2x-lcd) | framebuffer-based |
+| [BakeBit NanoHat OLED](http://wiki.friendlyarm.com/wiki/index.php/NanoHat_OLED) | [manual](https://github.com/drivebadger/ext-mobile-drivers/tree/master/bakebit-nanohat-oled) | for [NanoPi NEO/NEO2](http://wiki.friendlyarm.com/wiki/index.php/NanoPi_NEO2), not Raspberry Pi |
+| [BlinkStick Strip](https://www.blinkstick.com/products/blinkstick-strip) | [manual](https://github.com/drivebadger/ext-mobile-drivers/tree/master/blinkstick-strip) | USB instead of GPIO; our recommended device |
+| [Pimoroni Blinkt!](https://learn.pimoroni.com/tutorial/sandyj/getting-started-with-blinkt) | [manual](https://github.com/drivebadger/ext-mobile-drivers/tree/master/pimoroni-blinkt) | our recommended device |
+| [Pimoroni Scroll HAT Mini](https://shop.pimoroni.com/products/scroll-hat-mini) | [manual](https://github.com/drivebadger/ext-mobile-drivers/tree/master/pimoroni-scroll-hat-mini) |  |
+| [Uctronics 3.5 inch Touchscreen](https://www.uctronics.com/display/uctronics-3-5-inch-touchscreen-for-raspberry-pi-with-case.html) | [manual](https://github.com/drivebadger/ext-mobile-drivers/tree/master/uctronics-35inch-lcd) | framebuffer-based; avoid it |
+| [Waveshare 1.44inch LCD display HAT](https://www.waveshare.com/1.44inch-lcd-hat.htm) | [manual](https://github.com/drivebadger/ext-mobile-drivers/tree/master/waveshare-144inch-lcd-hat) |  |
+| [Waveshare True color RGB LED HAT](https://www.waveshare.com/rgb-led-hat.htm) | [manual](https://github.com/drivebadger/ext-mobile-drivers/tree/master/waveshare-rgb-led-hat) |  |
 
 [Here](https://github.com/drivebadger/ext-mobile-drivers) you will find a repository containing the current list of drivers, along with their documentation.
 
-Support for at least 2 more display devices is planned. Stay tuned for updates.
 
 ## The idea
 
