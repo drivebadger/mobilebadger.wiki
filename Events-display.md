@@ -39,4 +39,8 @@ There are a few types of events:
 - events regarding MTP/PTP devices
 - events linked to partition numbers
 
-Global events, and events related to target drives
+Global events, and events related to target drives, are mapped to the first LED pixel, or first LCD text row. Events regarding MTP/PTP devices are mapped to the **last** (or 10th) LED pixel or LCD text row.
+
+Events `operation_started` and `operation_finished` are linked to partition numbers, and also to LED pixel or LCD text row number, counting from 1 (as 0 is reserved for global events).
+
+For example, exfiltrating device `/dev/sdb` with 3 partitions (`/dev/sdb1`, `/dev/sdb2`, `/dev/sdb3`) will trigger pixel/rows 2, 3 and 4.
