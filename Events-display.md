@@ -43,7 +43,7 @@ So slot 0 is simply the first LED pixel or first line or text, slot 1 is second 
 
 ## Global and per-partition events
 
-There are exactly 8 types of events, from which some are global (bound with slot 0), while others are related to exfiltrated devices - where slot number is bound to partition number. Thanks to it, a simple 8 LED display can show stages of up to 7 parallel operations.
+There are exactly 8 types of events, from which some are global (mapped to slot 0), while others are related to exfiltrated devices - where slot number is mapped to partition number. Thanks to it, a simple 8 LED display can show stages of up to 7 parallel operations.
 
 Global events (slot 0):
 
@@ -56,7 +56,7 @@ Per-partition events (slots 1 to 7..9):
 
 - `media_device_detected` - MTP/PTP device was detected, and its exfiltration is about to start; represented by **last slot**
 - `media_device_processed` - MTP/PTP exfiltration is done
-- `operation_started` - hard drive was detected, and its exfiltration is about to start; each partition gets its own event, eg. `/dev/sdb1` is bound with slot 1, `/dev/sdb2` bound with slot 2 and so on
+- `operation_started` - hard drive was detected, and its exfiltration is about to start; each partition gets its own event, eg. `/dev/sdb1` is mapped to slot 1, `/dev/sdb2` mapped to slot 2 and so on
 - `operation_finished` - partition exfiltration is done
 
 This way, if you connect a modern Windows drive with many hidden/recovery/reserved partitions, you will always properly see, which operations are done, and which are still in progress.
