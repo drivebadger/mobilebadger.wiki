@@ -43,12 +43,21 @@ So slot 0 is simply the first LED pixel or first line or text, slot 1 is second 
 
 ## Global and per-partition events
 
-ready
-target_ready
-target_disconnected
-media_device_detected
-media_device_processed
-operation_started
+There are exactly 8 types of events, from which some are global (bound with slot 0), while others are related to exfiltrated devices - where slot number is bound to partition number. Thanks to it, a simple 8 LED display can show stages of up to 7 parallel operations.
+
+Global events:
+
+- `shutdown` - turn of all display, disable all LED pixels etc., depending on device type
+- `ready` - Mobile Badger device is ready to work after boot
+- `target_ready` - target drive was connected, recognized and mounted
+- `target_disconnected` - target drive was disconnected, fallback drive will be used
+
+Per-partition events:
+
+- `media_device_detected`
+- `media_device_processed`
+- `operation_started`
+- `operation_finished`
 
 
 There are a few types of events:
