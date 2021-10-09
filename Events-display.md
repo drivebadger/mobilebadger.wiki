@@ -35,7 +35,7 @@ The easiest way to handle this, especially in the field use, is to use simple LE
 While there multiple different display devices supported, where each of them has completely different capatilibies, there is a common idea of slots. Each device needs to display from 8 to 10 slots, counted from 0 to 7/8/9, where each slot is represented as:
 
 - multi-color LED pixel
-- single color LED row
+- LED column in a matrix LED display
 - text row on LCD display
 
 So slot 0 is simply the first LED pixel or first line or text, slot 1 is second LED pixel and so on.
