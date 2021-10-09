@@ -30,12 +30,31 @@ The easiest way to handle this, especially in the field use, is to use simple LE
 <img src="https://m.media-amazon.com/images/I/710Azn2ePJL._AC_SL1024_.jpg" width="300">
 
 
+## Slots
+
+While there multiple different display devices supported, where each of them has completely different capatilibies, there is a common idea of slots. Each device needs to display from 8 to 10 slots, counted from 0 to 7/8/9, where each slot is represented as:
+
+- multi-color LED pixel
+- single color LED row
+- text row on LCD display
+
+So slot 0 is simply the first LED pixel or first line or text, slot 1 is second LED pixel and so on.
+
+
 ## Global and per-partition events
+
+ready
+target_ready
+target_disconnected
+media_device_detected
+media_device_processed
+operation_started
+
 
 There are a few types of events:
 
-- global events (ready, shutdown etc.)
-- events regarding target drives (partition UUID registered in `/etc/drivebadger/drives/target.list` file)
+- global events: `ready` bound with slot 0, and `shutdown` affecting all slots
+- events regarding target drives (partition UUIDs registered in `target.uuid` files)
 - events regarding MTP/PTP devices
 - events linked to partition numbers
 
