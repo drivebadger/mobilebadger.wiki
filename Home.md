@@ -26,7 +26,7 @@ The purpose of both Drive Badger and Mobile Badger is to **change the economics 
 
 Is Drive Badger for me?
 
-- [Why ever use Drive Badger? This can be done manually, or by ad-hoc script.](https://github.com/drivebadger/drivebadger/wiki/Frequently-Asked-Questions-(beginner))
+- [Why ever use Drive Badger? This can be done manually, or by ad-hoc script.](https://github.com/drivebadger/project/wiki/Frequently-Asked-Questions)
 - [Legal and risk-related questions: when using Drive Badger is legal?](https://github.com/drivebadger/project/wiki/Legal-questions)
 - Before you buy anything - recommended hardware for [Drive Badger](https://github.com/drivebadger/drivebadger/wiki/Recommended-hardware) and [Mobile Badger](https://github.com/drivebadger/mobilebadger/wiki/Recommended-hardware)...
 - [Installation manual](https://github.com/drivebadger/mobilebadger/wiki/Installing) and [ready to use install script](https://github.com/drivebadger/mobilebadger/wiki/Install-script).
