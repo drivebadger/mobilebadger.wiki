@@ -29,6 +29,8 @@ Is Drive Badger for me?
 - [Legal and risk-related questions: when using Drive Badger is legal?](https://github.com/drivebadger/project/wiki/Legal-questions)
 - Before you buy anything - recommended hardware for [Drive Badger](https://github.com/drivebadger/drivebadger/wiki/Recommended-hardware) and [Mobile Badger](https://github.com/drivebadger/mobilebadger/wiki/Recommended-hardware)...
 - [Installation manual](https://github.com/drivebadger/mobilebadger/wiki/Installing) and [ready to use install script](https://github.com/drivebadger/mobilebadger/wiki/Install-script).
+- [How the data storage is organized](https://github.com/drivebadger/mobilebadger/wiki/Data-storage)
+- [Event display: what is actually happening with your device?](https://github.com/drivebadger/mobilebadger/wiki/Events-display)
 
 I want to stay current...
 
