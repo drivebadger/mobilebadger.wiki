@@ -1,12 +1,13 @@
 ## What is Mobile Badger?
 
-Mobile Badger is a subproject of [Drive Badger](https://github.com/drivebadger/drivebadger/wiki), dedicated for data exfiltration from:
+Mobile Badger is a subproject of [Drive Badger](https://github.com/drivebadger/drivebadger/wiki), dedicated for stealth data exfiltration from:
 
 1. Mobile devices (all brands and models that connect to the computer using USB, and support either MTP or PTP protocol for transferring data):
 
 - [Android phones, tablets and possibly other devices](Tested-systems)
 - iOS-based devices (iPhone, iPad)
 - Windows Phone 8/10 (Lumia phones)
+- Symbian
 
 2. USB Mass Storage devices:
 
