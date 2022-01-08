@@ -12,7 +12,7 @@ Mobile Badger works by intercepting such rules and creating ephemeral `systemd` 
 - decrypted (if the key is available)
 - mounted read-only
 - processed by the same [hooks](https://github.com/drivebadger/drivebadger/wiki/Hook-repositories), that are used by Drive Badger
-- exfiltrated - again, using the same [exclusion rules](https://github.com/drivebadger/drivebadger/wiki/Configuration-repositories), that are used by Drive Badger
+- exfiltrated - again, using the same [exclusion rules](https://github.com/drivebadger/drivebadger/wiki/Exclusion-rules), that are used by Drive Badger
 - if any injector script is found:
    - mounted read-write (if supported for this filesystem and possible)
    - processed by [injector script](https://github.com/drivebadger/drivebadger/wiki/Filesystem-injection-support)
