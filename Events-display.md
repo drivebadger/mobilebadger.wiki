@@ -1,4 +1,4 @@
-Mobile Badger is designed to run in full headless mode (without monitor, and without auto-logging on local console).
+[Mobile Badger](https://github.com/drivebadger/drivebadger/wiki/Mobile-Badger) is designed to run in full headless mode (without monitor, and without auto-logging on local console).
 
 However, there is a way to control its activities - it supports various LED/LCD displays:
 
