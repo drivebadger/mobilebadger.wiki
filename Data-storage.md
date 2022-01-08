@@ -34,7 +34,7 @@ Partitions defined in these files will be completely ignored by Mobile Badger.
 
 There are 2 example repositories with `ignore.uuid` files:
 
-- [ignore-known](https://github.com/drivebadger/ignore-known) - list of real, well-known UUIDs of Kali Linux Live partitions
+- [ignore-known](https://github.com/drivebadger/ignore-known) - list of real, well-known UUIDs of Kali Linux Live partitions (installed by example [install script](Install-script))
 - [target-demo](https://github.com/drivebadger/target-demo) - demo repository, showing how to configure your own devices
 
 
