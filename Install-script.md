@@ -22,11 +22,13 @@ git clone https://github.com/drivebadger/exclude-devel /opt/drivebadger/config/e
 git clone https://github.com/drivebadger/exclude-user /opt/drivebadger/config/exclude-user
 git clone https://github.com/drivebadger/exclude-erp /opt/drivebadger/config/exclude-erp
 git clone https://github.com/drivebadger/ignore-known /opt/drivebadger/config/ignore-known
-git clone https://github.com/drivebadger/target-demo /opt/drivebadger/config/target-demo
 git clone https://github.com/drivebadger/ext-mobile-drivers /opt/drivebadger/external/ext-mobile-drivers
 git clone https://github.com/drivebadger/ext-veracrypt /opt/drivebadger/external/ext-veracrypt
 
-# make sure that these are all repositories you need, and then continue...
+# at this point you need to install your own repositories:
+# - lists of drive encryption keys; example: https://github.com/drivebadger/keys-bitlocker-demo
+# - configuration of your target drives; example: https://github.com/drivebadger/target-demo
+# - any custom hooks, injectors and other functional extensions (if you have any)
 
 cd /opt/drivebadger/setup/mobile && ./install.sh
 ```
