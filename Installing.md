@@ -2,13 +2,13 @@
 
 Before you start installing anything, you need to choose the best [hardware platform](Recommended-hardware) for your particular needs - this choice determines both possible operating systems, and installation method:
 
-- Raspberry Pi and Raspbian (currently renamed to [Raspberry Pi OS](https://www.raspberrypi.com/software/operating-systems/)) or [Ubuntu for Raspberry Pi](https://ubuntu.com/download/raspberry-pi) - download OS image
+- Raspberry Pi and Raspbian (currently renamed to [Raspberry Pi OS](https://www.raspberrypi.com/software/operating-systems/)) or [Ubuntu for Raspberry Pi](https://ubuntu.com/download/raspberry-pi) - download OS image, write it to MicroSD memory card, mount the first partition and create empty file named "ssh" (without any extension)
+- NanoPi ([NEO2](https://download.friendlyarm.com/nanopineo2) and [NEO3](https://download.friendlyarm.com/nanopineo3)) - download Ubuntu FriendlyElec image, write it to MicroSD memory card, and it's ready for work
+- ordinary desktop computer or laptop - [Debian](https://www.debian.org/distrib/), [Ubuntu](https://ubuntu.com/download), [Kali Linux](https://www.kali.org/get-kali/) or other Debian clone with [systemd version 229](https://lwn.net/Articles/676160/) or newer (released 2016+) - download chosen image, write it to CD/DVD or pen drive, and run the standard installer
+- Macbook (including [M1 CPU](https://support.apple.com/en-us/HT211814)) - [Kali Linux](https://www.kali.org/get-kali/) (see below)
 
 
 
-1. Choose your hardware. Of course you are not bound to the [recommended hardware](Recommended-hardware) - if you eg. have existing Raspberry Pi device, you can use it. Just test, if it gives you expected performance.
-
-2. Choose your Linux distribution. Mobile Badger can work on any Linux distribution that uses [systemd version 229](https://lwn.net/Articles/676160/) or newer, however is tested with Debian, Ubuntu and Raspbian.
 
 If your chosen hardware has 3 GB RAM or less, we advise that you choose 32-bit version (if you have 32- and 64-bit version to choose). Also, if you choosed specialized hardware like Raspberry Pi, it is better to use a specialized distribution (eg. Raspbian), with dedicated kernel version and additional userland tools, than generic Ubuntu for ARM.
 
