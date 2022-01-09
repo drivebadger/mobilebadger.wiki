@@ -73,7 +73,7 @@ Good choice, if:
 - uses either Raspbian Buster or Ubuntu 20.04 LTS for ARM (both 32 and 64 bit versions)
 - price [below $100](https://botland.com.pl/raspberry-pi-400/17918-raspberry-pi-400-us-wifi-dualband-bluetooth-4gb-ram-18ghz-728886755028.html)
 
-**Good choice, if you don't need to hide your equipment, but still need it to be mobile.**
+Good choice, if you don't need to hide your equipment, but still need it to be mobile.
 
 <img src="https://www.telepolis.pl/images/2020/11/raspberry-pi-400-klawiatura-i-myszka.jpg" width="450">
 
