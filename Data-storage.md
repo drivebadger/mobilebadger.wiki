@@ -2,7 +2,7 @@
 - on internal memory card (or hard drive, depending on chosen hardware - it is later called "fallback storage")
 - on attached USB external drive (later called "target drive")
 
-## How connected drives are discovered
+# How connected drives are discovered
 
 When an USB Mass Storage device is connected to (or disconnected from) a Linux computer, series of `udev` events are generated. Particularly there is "add" event for each detected device, and each detected partition. Such events can be intercepted and can eg. run some program, create and start a new systemd service etc.
 
@@ -19,7 +19,7 @@ Mobile Badger works by intercepting such rules and creating ephemeral `systemd` 
 - closed
 
 
-## `ignore.uuid` files
+# `ignore.uuid` files
 
 `ignore.uuid` files (provided via [configuration repositories](https://github.com/drivebadger/drivebadger/wiki/Configuration-repositories)) contain lists of UUID partition identifiers, one per line, eg:
 
@@ -38,7 +38,7 @@ There are 2 example repositories with `ignore.uuid` files:
 - [target-demo](https://github.com/drivebadger/target-demo) - demo repository, showing how to configure your own devices
 
 
-## `target.uuid` files
+# `target.uuid` files
 
 `target.uuid` files contain lists of UUID partition identifiers, one per line. Partitions defined in this file will be:
 
@@ -53,18 +53,20 @@ If you connect many target drives simultaneously:
 To fix it, just disconnect your chosen target drive, wait 10 seconds and connect it again.
 
 
-## `rebuild-uuid-lists.sh` script
+# `rebuild-uuid-lists.sh` script
 
 `ignore.uuid` and `target.uuid` files are not used directly - instead, after each Git update (or other update operation), all such files are processed by `/opt/drivebadger/internal/mobile/rebuild-uuid-lists.sh` script, which generates temporary files, without comments and empty lines.
 
 If you deploy updates to your Mobile Badger devices other way, than by executing `/opt/drivebadger/update.sh` script, you need to remember about executing `rebuild-uuid-lists.sh` at the end.
 
 
-## Additional requirements for target partitions:
+# Additional requirements for target partitions
 
 1. For best performance, target partitions should be formatted as `ext4`, however it's not required. You can use any Linux-writable filesystem type. However, as opposite to Drive Badger persistent partitions, LUKS encryption is not supported here.
 
-2. Target filesystem has to have already created one of the following directory chains:
+2. LUKS target drive encryption is not supported - unless you [install](Installing) Mobile Badger on laptop or desktop computer, on top of [Kali Linux](https://github.com/drivebadger/drivebadger/wiki/Kali-Linux), instead of Raspberry Pi and Raspbian.
+
+3. Target filesystem has to have already created one of the following directory chains:
 
 ```
 .support/.files
@@ -77,7 +79,7 @@ Exfiltrated data is then saved to eg. `/media/target/.files/.data/20210723/$devi
 If neither of these directory chains is found, then fallback storage will be used. This is a kind of "security by obscurity" mechanism, that at least prevents accidential showing names and serial numbers of exfiltrated devices, when someone accidentally attached your target drive to quickly inspect its contents. You can put eg. some movies or mp3 files inside its root directory, while `.files` directory will be hidden by many file managers.
 
 
-## Can Drive Badger Kali persistent partitions can be used with Mobile Badger?
+# Can Drive Badger Kali persistent partitions can be used with Mobile Badger?
 
 Yes, but only unencrypted ones. LUKS encryption is not supported.
 
@@ -87,7 +89,7 @@ Drive Badger device contains 3 partitions (or more):
 - if you created additional partitions (encrypted or not), their UUIDs should also be added to `ignore.uuid` file
 
 
-## Fallback storage
+# Fallback storage
 
 When:
 
