@@ -35,26 +35,44 @@ The second option gives you additional capabilities: Kali Linux works exactly th
 
 # Second stage - installing and configuring Mobile Badger
 
-1. Open the terminal, execute `sudo su -` to become root, and execute:
+#### Basic installation
+
+Boot into your new Linux, make sure that you have working Internet connection, open the terminal, execute `sudo su -` to become root, and execute:
 
 ```
 apt update
 apt install git
 git clone https://github.com/drivebadger/drivebadger /opt/drivebadger
+git clone https://github.com/drivebadger/compat /opt/drivebadger/external/compat
+git clone https://github.com/drivebadger/ext-veracrypt /opt/drivebadger/external/ext-veracrypt
+git clone https://github.com/drivebadger/ignore-known /opt/drivebadger/config/ignore-known
 ```
 
-2. Now you need to clone all chosen Drive Badger [configuration repositories](https://github.com/drivebadger/drivebadger/wiki/Configuration-repositories) and [hook repositories](https://github.com/drivebadger/drivebadger/wiki/Hook-repositories) into respectively `/opt/drivebadger/config` and `/opt/drivebadger/hooks` directories:
+#### Configuring and installing functional extensions
 
-- this includes also your own (or 3rd party) repositories outside [github.com/drivebadger](https://github.com/drivebadger) namespace
-- for Github private repositories, see scripts inside `/opt/drivebadger/internal/git` directory - you can use them to setup deployment keys, to update everything using `/opt/drivebadger/update.sh` script next time
+The above set of 4 repositories is a bare minimum - enough to run the exfiltration process, but not enough to achieve optimal performance, handle encrypted drives or network shares. Now you need to clone all chosen [configuration repositories](https://github.com/drivebadger/drivebadger/wiki/Configuration-repositories) and [hooks](https://github.com/drivebadger/drivebadger/wiki/Hook-repositories) into respectively `/opt/drivebadger/config` and `/opt/drivebadger/hooks` directories:
+
+- this includes also your own (or 3rd party) repositories outside [github.com/drivebadger namespace](https://github.com/drivebadger)
+- you can also use Github private repositories, see [how to install them](https://github.com/drivebadger/drivebadger/wiki/Configuration-repositories#installing-private-repositories)
 - you can also use SVN repositories
 - you can also manually create subdirectories there
 
-3. Make sure that you cloned everything that you want to use (see our [reference install script](Install-script) as checklist). Then execute:
+#### Drive encryption keys
+
+Mobile Badger supports 4 most important drive encryption methods: [Apple FileVault](https://github.com/drivebadger/drivebadger/wiki/Encryption-support-(FileVault)), [Bitlocker](https://github.com/drivebadger/drivebadger/wiki/Encryption-support-(Bitlocker)), [LUKS](https://github.com/drivebadger/drivebadger/wiki/Encryption-support-(LUKS)) and [VeraCrypt](https://github.com/drivebadger/drivebadger/wiki/Encryption-support-(VeraCrypt)). Of course, decryption is possible only when you [obtained](https://github.com/drivebadger/fieldmanual/wiki/Configuring-encryption-keys) and installed encryption keys (either [assigned to drives, or not](https://github.com/drivebadger/drivebadger/wiki/Encryption-support#key-storage)).
+
+For security reasons, in most cases you should keep your encryption keys in a private repository. See how to [install private repositories](https://github.com/drivebadger/drivebadger/wiki/Configuration-repositories#installing-private-repositories).
+
+#### Filesystem injectors
+
+While Mobile Badger's main functionality is data exfiltration, it is also able to [make changes to the copied filesystem](https://github.com/drivebadger/drivebadger/wiki/Filesystem-injection-support): create files or directories, write data into them, rename, delete etc. This feature is called filesystem injection and is done by "injectors". See [injectors-playground](https://github.com/drivebadger/injectors-playground) repository for example scripts.
+
+After you create your own injector repositories, you need to clone them into `/opt/drivebadger/injectors` directory.
+
+#### Arming the device
+
+Make sure that you cloned everything that you want to use (see our [reference install script](Install-script) as checklist). Then open the terminal, execute `sudo su -` to become root, and execute:
 
 `cd /opt/drivebadger/setup/mobile && ./install.sh`
 
-This will:
-
-- install all required external components
-- "arm" your computer by enabling custom rules that intercept events of plugging in USB devices
+This will "arm" your computer by enabling custom `systemd` rules that intercept events of plugging in USB devices.
