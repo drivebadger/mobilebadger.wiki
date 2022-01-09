@@ -46,7 +46,6 @@ Below you'll find our 4 recommended computer models (depending on your modus ope
 - 8-line text OLED display, [showing current activities](Events-display)
 - mini-jack sound output, 3 programmable keys, elegant case - easy to disguise as mp3 player
 - price [below $75](https://botland.com.pl/moduly-nanopi/9477-zestaw-complete-starter-kit-z-nanopi-neo-512mb-5904422313432.html)
-- this is [the probable successor](https://kamami.pl/nano-pi-board/580478-nanopi-neo3-minikomputer-z-procesorem-rockchip-rk3328-i-2gb-ram.html), with only 1x USB 3.0 port, 2 GB RAM, faster CPU, uses customized version of Ubuntu 20.04 LTS, unfortunately [without any display](https://github.com/drivebadger/mobilebadger/wiki/Events-display) (only [BlinkStick Strip](https://www.blinkstick.com/products/blinkstick-strip) can be used)
 
 Good choice, if:
 
@@ -56,9 +55,17 @@ Good choice, if:
 <img src="https://cdn3.botland.com.pl/78517-pdt_540/zestaw-complete-starter-kit-z-nanopi-neo-512mb.jpg" width="200">
 
 
-
 ## For partially covert use: NanoPi-NEO3
 
+- still one of the smallest models (just 48 x 48 mm)
+- only 1x USB 3.0 port (requires either USB hub and [BlinkStick Strip](https://www.blinkstick.com/products/blinkstick-strip) display, or working in full [headless](Events-display) / [fallback storage}(Data-storage) modes)
+- faster CPU than NEO2, 2 GB RAM - enough for data exfiltration and possible future functionalities, eg. image recognition
+- small power requirements, works very well with majority of power banks, cheap power supplies etc., no overheating problems
+- uses customized version of Ubuntu 20.04 LTS
+- comparing to NEO2: no LCD display, no buttons, no mini-jack sound output, plastic case instead of aluminum (but still good quality)
+- price [below $100](https://kamami.pl/nano-pi-board/580478-nanopi-neo3-minikomputer-z-procesorem-rockchip-rk3328-i-2gb-ram.html)
+
+<img src="https://kamami.pl/72356-thickbox_default/nanopi-neo3-minikomputer-z-procesorem-rockchip-rk3328-i-2gb-ram.jpg" width="350">
 
 
 ## For mobile, but explicit use: Raspberry Pi 400
