@@ -27,7 +27,7 @@ If you choose Kali Linux, you have 2 options:
 
 2. Download [live image](https://www.kali.org/get-kali/#kali-live) and do everything just like in [stage 2 of Drive Badger installation](https://github.com/drivebadger/drivebadger/wiki/Installing#second-stage-installing-kali-linux):
    - write it to USB drive
-   - create the third, [encrypted partition](https://www.kali.org/docs/usb/usb-persistence/) on that drive
+   - create the third, [encrypted persistent partition](https://www.kali.org/docs/usb/usb-persistence/) on that drive
    - each time boot the computer from this drive in Live USB Encrypted Persistence mode
 
 The second option gives you additional capabilities: Kali Linux works exactly the same as it would be installed on your computer, allowing also to **encrypt the target partition** (which is not possible on Raspberry Pi).
