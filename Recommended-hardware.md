@@ -12,8 +12,8 @@ This includes Raspberry Pi and its clones (if you expect discretion and mobility
 There are 8 key factors, that you should consider:
 
 - your modus operandi (it determines all the rest, and it may differ between attacks):
-   - mobile, concealed
-   - mobile, explicit
+   - mobile, covert/concealed use
+   - mobile, explicit use
    - stationary
 - power (consumption, stability on not enough power, cooperation with power banks)
 - general CPU and I/O performance
@@ -32,10 +32,10 @@ There are 8 key factors, that you should consider:
 
 # Recommended models
 
-Below you'll find our 3 recommended computer models.
+Below you'll find our 4 recommended computer models (depending on your modus operandi).
 
 
-## For concealed use: [NanoPi-NEO2](http://wiki.friendlyarm.com/wiki/index.php/NanoPi_NEO2) + [BakeBit NanoHat OLED](http://wiki.friendlyarm.com/wiki/index.php/NanoHat_OLED)
+## For fully concealed use: [NanoPi-NEO2](http://wiki.friendlyarm.com/wiki/index.php/NanoPi_NEO2) + [BakeBit NanoHat OLED](http://wiki.friendlyarm.com/wiki/index.php/NanoHat_OLED)
 
 - **absolutely the smallest one** (just 40 x 40 mm)
 - slow data transfers - general performance similar to Raspberry Pi 3B
@@ -54,6 +54,11 @@ Good choice, if:
 - you want to bring (and use) it hidden inside a protected area, without being noticed by anyone
 
 <img src="https://cdn3.botland.com.pl/78517-pdt_540/zestaw-complete-starter-kit-z-nanopi-neo-512mb.jpg" width="200">
+
+
+
+## For partially covert use: NanoPi-NEO3
+
 
 
 ## For mobile, but explicit use: Raspberry Pi 400
