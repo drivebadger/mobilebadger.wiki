@@ -58,7 +58,7 @@ Good choice, if:
 ## For partially covert use: NanoPi-NEO3
 
 - still one of the smallest models (just 48 x 48 mm)
-- only 1x USB 3.0 port (requires either USB hub and [BlinkStick Strip](https://www.blinkstick.com/products/blinkstick-strip) display, or working in full [headless](Events-display) / [fallback storage}(Data-storage) modes)
+- only 1x USB 3.0 port (requires either USB hub and [BlinkStick Strip](https://www.blinkstick.com/products/blinkstick-strip) display, or working in full [headless](Events-display) / [fallback storage](Data-storage) modes)
 - faster CPU than NEO2, 2 GB RAM - enough for data exfiltration and possible future functionalities, eg. image recognition
 - small power requirements, works very well with majority of power banks, cheap power supplies etc., no overheating problems
 - uses customized version of Ubuntu 20.04 LTS
