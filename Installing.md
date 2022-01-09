@@ -71,7 +71,7 @@ After you create your own injector repositories, you need to clone them into `/o
 
 ### Arming the device
 
-Make sure that you cloned everything that you want to use (see our [reference install script](Install-script) as checklist). Then open the terminal, execute `sudo su -` to become root, and execute:
+Make sure that you cloned everything that you want to use. Then open the terminal, execute `sudo su -` to become root, and execute:
 
 `cd /opt/drivebadger/setup/mobile && ./install.sh`
 
