@@ -1,4 +1,10 @@
-### First stage - installing your chosen Debian/Ubuntu version
+# First stage - choosing hardware platform, installing OS
+
+Before you start installing anything, you need to choose the best [hardware platform](Recommended-hardware) for your particular needs - this choice determines both possible operating systems, and installation method:
+
+- Raspberry Pi and Raspbian (currently renamed to [Raspberry Pi OS](https://www.raspberrypi.com/software/operating-systems/)) or [Ubuntu for Raspberry Pi](https://ubuntu.com/download/raspberry-pi) - download OS image
+
+
 
 1. Choose your hardware. Of course you are not bound to the [recommended hardware](Recommended-hardware) - if you eg. have existing Raspberry Pi device, you can use it. Just test, if it gives you expected performance.
 
@@ -9,7 +15,7 @@ If your chosen hardware has 3 GB RAM or less, we advise that you choose 32-bit v
 3. Install and configure your Linux.
 
 
-### Second stage - installing and configuring Mobile Badger
+# Second stage - installing and configuring Mobile Badger
 
 1. Open the terminal, execute `sudo su -` to become root, and execute:
 
