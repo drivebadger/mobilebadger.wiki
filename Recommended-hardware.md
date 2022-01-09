@@ -1,6 +1,11 @@
-[Mobile Badger](https://github.com/drivebadger/drivebadger/wiki/Mobile-Badger) can be run on any hardware, that has 2 working USB ports - from Raspberry Pi and its clones, through laptops, desktop computers, to servers. On this page you will find our insights and recommendations about **choosing the proper hardware particularly for you**.
+[Mobile Badger](https://github.com/drivebadger/drivebadger/wiki/Mobile-Badger) can be run on any hardware, that:
 
-## Key factors for choosing the best hardware
+- has at least 2 working USB ports (in some circumstances, just 1)
+- is able to run Debian, Ubuntu, Kali Linux, Raspbian (or any other Debian clone) with [systemd version 229](https://lwn.net/Articles/676160/) or newer (released 2016+)
+
+This includes Raspberry Pi and its clones (if you expect discretion and mobility above all), through laptops, desktop computers, to servers. On this page you will find our insights and recommendations about **choosing the proper hardware for your particular needs**.
+
+# Key factors for choosing the best hardware
 
 There are 3 key factors:
 
@@ -9,12 +14,12 @@ There are 3 key factors:
 - number of available USB 3.0 (or newer) ports
 
 
-## Recommended models
+# Recommended models
 
 Below you'll find our 3 recommended computer models. **If you're looking for recommended external storage devices, go to [this page](https://github.com/drivebadger/drivebadger/wiki/Recommended-hardware) instead.**
 
 
-### For concealed use: [NanoPi-NEO2](http://wiki.friendlyarm.com/wiki/index.php/NanoPi_NEO2) + [BakeBit NanoHat OLED](http://wiki.friendlyarm.com/wiki/index.php/NanoHat_OLED)
+## For concealed use: [NanoPi-NEO2](http://wiki.friendlyarm.com/wiki/index.php/NanoPi_NEO2) + [BakeBit NanoHat OLED](http://wiki.friendlyarm.com/wiki/index.php/NanoHat_OLED)
 
 - **absolutely the smallest one** (just 40 x 40 mm)
 - slow data transfers - general performance similar to Raspberry Pi 3B
@@ -35,7 +40,7 @@ Good choice, if:
 <img src="https://cdn3.botland.com.pl/78517-pdt_540/zestaw-complete-starter-kit-z-nanopi-neo-512mb.jpg" width="200">
 
 
-### For mobile, but explicit use: Raspberry Pi 400
+## For mobile, but explicit use: Raspberry Pi 400
 
 - the fastest version of Raspberry Pi, with **resolved overheating problem** from Raspberry Pi 4
 - 6-7x better CPU performance than Raspberry Pi 3B or above NanoPi-NEO2
@@ -54,7 +59,7 @@ Good choice, if:
 <img src="https://allegro.stati.pl/AllegroIMG/PRODUCENCI/ANKER/PowerCore-Select-20000/a1-power-bank-anker-powercore-select-20000mah.jpg" width="350">
 
 
-### For stationary use: Dell Optiplex 7040 Micro
+## For stationary use: Dell Optiplex 7040 Micro
 
 - this particular model has 6x USB 3.0 ports, external power supply and case small enough to treat it as a mobile device
 - Intel Core i5-6500T CPU gives totally outstanding performance, comparing to the above models
