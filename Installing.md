@@ -7,12 +7,20 @@ Before you start installing anything, you need to choose the best [hardware plat
 - ordinary desktop computer or laptop - [Debian](https://www.debian.org/distrib/), [Ubuntu](https://ubuntu.com/download), [Kali Linux](https://www.kali.org/get-kali/) or other Debian clone with [systemd version 229](https://lwn.net/Articles/676160/) or newer (released 2016+) - download chosen image, write it to CD/DVD or pen drive, and run the standard installer
 - Macbook (including [M1 CPU](https://support.apple.com/en-us/HT211814)) - [Kali Linux](https://www.kali.org/get-kali/) (see below)
 
+### Raspberry Pi - Raspbian or Ubuntu?
+
+Choosing [Raspberry Pi](Recommended-hardware) platform, you have to choose between Raspbian and Ubuntu. Differences:
 
 
+### 32-bit or 64-bit OS?
 
 If your chosen hardware has 3 GB RAM or less, we advise that you choose 32-bit version (if you have 32- and 64-bit version to choose). Also, if you choosed specialized hardware like Raspberry Pi, it is better to use a specialized distribution (eg. Raspbian), with dedicated kernel version and additional userland tools, than generic Ubuntu for ARM.
 
 3. Install and configure your Linux.
+
+
+### Kali Linux - full installation or Live USB Persistence mode?
+
 
 
 # Second stage - installing and configuring Mobile Badger
