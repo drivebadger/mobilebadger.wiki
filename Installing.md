@@ -2,7 +2,7 @@
 
 Before you start installing anything, you need to choose the best [hardware platform](Recommended-hardware) for your particular needs - this choice determines both possible operating systems, and installation method:
 
-- Raspberry Pi and Raspbian (currently renamed to [Raspberry Pi OS](https://www.raspberrypi.com/software/operating-systems/)) or [Ubuntu for Raspberry Pi](https://ubuntu.com/download/raspberry-pi) - download OS image, write it to MicroSD memory card, mount the first partition and create empty file named "ssh" (without any extension)
+- Raspberry Pi and Raspbian (currently renamed to [Raspberry Pi OS](https://www.raspberrypi.com/software/operating-systems/)) or [Ubuntu for Raspberry Pi](https://ubuntu.com/download/raspberry-pi) - download OS image, write it to MicroSD memory card, mount the first partition and [create empty file named "ssh"](https://linuxize.com/post/how-to-enable-ssh-on-raspberry-pi/) (without any extension)
 - NanoPi ([NEO2](https://download.friendlyarm.com/nanopineo2) and [NEO3](https://download.friendlyarm.com/nanopineo3)) - download Ubuntu FriendlyElec image, write it to MicroSD memory card, and it's ready for work
 - ordinary desktop computer or laptop - [Debian](https://www.debian.org/distrib/), [Ubuntu](https://ubuntu.com/download), [Kali Linux](https://www.kali.org/get-kali/) or other Debian clone with [systemd version 229](https://lwn.net/Articles/676160/) or newer (released 2016+) - download chosen image, write it to CD/DVD or pen drive, and run the standard installer
 - Macbook (including [M1 CPU](https://support.apple.com/en-us/HT211814)) - [Kali Linux](https://www.kali.org/get-kali/) (see below)
