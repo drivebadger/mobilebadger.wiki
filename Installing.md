@@ -30,9 +30,7 @@ If you choose Kali Linux, you have 2 options:
    - create the third, [encrypted persistent partition](https://www.kali.org/docs/usb/usb-persistence/) on that drive
    - each time boot the computer from this drive in Live USB Encrypted Persistence mode
 
-The second option gives you additional capabilities: Kali Linux works exactly the same as it would be installed on your computer, allowing also to **encrypt the target partition** (which is not possible on Raspberry Pi).
-
-On the other hand, booting Kali Linux in this mode (even without encryption) requires having a screen and keyboard, to manually choose 4th or 5th option at each boot. So this mode is suitable mainly for laptops.
+The second option gives you additional capabilities: Kali Linux works exactly the same as it would be installed on your computer, allowing also to **encrypt the target partition** (which is not possible on Raspberry Pi). On the other hand, booting Kali Linux in this mode (even without encryption) requires having a screen and keyboard, to manually choose 4th or 5th option at each boot. So this mode is suitable mainly for laptops.
 
 
 # Second stage - installing and configuring Mobile Badger
