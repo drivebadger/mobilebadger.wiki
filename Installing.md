@@ -11,16 +11,28 @@ Before you start installing anything, you need to choose the best [hardware plat
 
 Choosing [Raspberry Pi](Recommended-hardware) platform, you have to choose between Raspbian and Ubuntu. Differences:
 
+- Raspbian (32-bit only) - it's a clone of Debian, heavily modified for Raspberry Pi, with lots of additional tools, preconfigured to work in graphical mode
+- Raspberry Pi OS ([64-bit Raspbian](https://pimylifeup.com/raspberry-pi-64-bit/)) - rather stay away from this version (as for December 2021) because of many small problems waiting to be fixed
+- Ubuntu 20.04 for Raspberry Pi - available in both 32-bit and 64-bit versions, only for Raspberry Pi 4 - its potential advantage is better compatibility with standard Ubuntu Server, and newer software versions (comparing to Debian/Raspbian)
 
 ### 32-bit or 64-bit OS?
 
-If your chosen hardware has 3 GB RAM or less, we advise that you choose 32-bit version (if you have 32- and 64-bit version to choose). Also, if you choosed specialized hardware like Raspberry Pi, it is better to use a specialized distribution (eg. Raspbian), with dedicated kernel version and additional userland tools, than generic Ubuntu for ARM.
-
-3. Install and configure your Linux.
-
+If your chosen hardware has 3 GB RAM or less, we advise that you choose [32-bit version](https://www.lubby.org/ebooks/memory/32bit.htm) (if you have 32-bit and 64-bit version to choose). Also, if you choosed specialized hardware like Raspberry Pi, it is better to use a specialized distribution (eg. Raspbian), with dedicated kernel version and additional userland tools, than generic Ubuntu for ARM.
 
 ### Kali Linux - full installation or Live USB Persistence mode?
 
+If you choose Kali Linux, you have 2 options:
+
+1. Download [install image](https://www.kali.org/get-kali/#kali-bare-metal) for your chosen hardware architecture, and install it as primary OS on your computer.
+
+2. Download [live image](https://www.kali.org/get-kali/#kali-live) and do everything just like in [stage 2 of Drive Badger installation](https://github.com/drivebadger/drivebadger/wiki/Installing#second-stage-installing-kali-linux):
+   - write it to USB drive
+   - create the third, [encrypted partition](https://www.kali.org/docs/usb/usb-persistence/) on that drive
+   - each time boot the computer from this drive in Live USB Encrypted Persistence mode
+
+The second option gives you additional capabilities: Kali Linux works exactly the same as it would be installed on your computer, allowing also to **encrypt the target partition** (which is not possible on Raspberry Pi).
+
+On the other hand, booting Kali Linux in this mode (even without encryption) requires having a screen and keyboard, to manually choose 4th or 5th option at each boot. So this mode is suitable mainly for laptops.
 
 
 # Second stage - installing and configuring Mobile Badger
