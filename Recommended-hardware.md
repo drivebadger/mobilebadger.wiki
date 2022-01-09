@@ -1,3 +1,5 @@
+**If you're looking for recommended external storage devices, go to [this page](https://github.com/drivebadger/drivebadger/wiki/Recommended-hardware) instead.**
+
 [Mobile Badger](https://github.com/drivebadger/drivebadger/wiki/Mobile-Badger) can be run on any hardware, that:
 
 - has at least 2 working USB ports (in some circumstances, just 1)
@@ -7,16 +9,30 @@ This includes Raspberry Pi and its clones (if you expect discretion and mobility
 
 # Key factors for choosing the best hardware
 
-There are 3 key factors:
+There are 8 key factors, that you should consider:
 
+- your modus operandi (it determines all the rest, and it may differ between attacks):
+   - mobile, concealed
+   - mobile, explicit
+   - stationary
 - power (consumption, stability on not enough power, cooperation with power banks)
 - general CPU and I/O performance
 - number of available USB 3.0 (or newer) ports
+- compatibility with [display devices](Events-display)
+- emphasis on standardization and interchangeability - or performance maximization (mobile version)
+- working temperature and cooling issues (mobile version)
+- encryption support (available on [laptops only](Installing#kali-linux---full-installation-or-live-usb-persistence-mode))
+
+# Mobile device for concealed use - what to choose and why?
+
+# How many USB ports and why?
+
+# Exfiltration to internal memory card - when does it make sense? 
 
 
 # Recommended models
 
-Below you'll find our 3 recommended computer models. **If you're looking for recommended external storage devices, go to [this page](https://github.com/drivebadger/drivebadger/wiki/Recommended-hardware) instead.**
+Below you'll find our 3 recommended computer models.
 
 
 ## For concealed use: [NanoPi-NEO2](http://wiki.friendlyarm.com/wiki/index.php/NanoPi_NEO2) + [BakeBit NanoHat OLED](http://wiki.friendlyarm.com/wiki/index.php/NanoHat_OLED)
