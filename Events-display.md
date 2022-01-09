@@ -73,7 +73,7 @@ $colors = array (
 
 # Global, per-device and per-partition events
 
-There are exactly 8 types of events, from which some are global (mapped to slot 0), while others are related to exfiltrated devices - where slot number is mapped to partition number. Thanks to it, a simple 8 LED display can show stages of up to 7 parallel operations.
+There are exactly 8 types of events, from which half of them are global (mapped to slot 0), while the other half are related to exfiltrated devices - where slot number is mapped to device and partition number. Thanks to it, a simple 8 LED display can simultaneously show stages of up to 7 parallel operations.
 
 Global events (slot 0):
 
@@ -82,10 +82,13 @@ Global events (slot 0):
 - `target_ready` - target drive was connected, recognized and mounted
 - `target_disconnected` - target drive was disconnected, fallback drive will be used
 
+Per-device events (always last slot):
+
+- `media_device_detected` - MTP/PTP device was detected, and its exfiltration is about to start
+- `media_device_processed` - MTP/PTP exfiltration is done
+
 Per-partition events (slots 1 to 7..9):
 
-- `media_device_detected` - MTP/PTP device was detected, and its exfiltration is about to start; represented by **last slot**
-- `media_device_processed` - MTP/PTP exfiltration is done
 - `operation_started` - hard drive was detected, and its exfiltration is about to start; each partition gets its own event, eg. `/dev/sdb1` is mapped to slot 1, `/dev/sdb2` mapped to slot 2 and so on
 - `operation_finished` - partition exfiltration is done
 
