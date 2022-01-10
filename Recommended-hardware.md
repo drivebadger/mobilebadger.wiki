@@ -41,6 +41,17 @@ If you want to choose an original Raspberry Pi, choose 3B model, which is quite 
 
 # How many USB ports and why?
 
+Above we stated that you need at least 2 working USB ports. In fact, the exact number of required USB ports depends on planned usage. USB ports - apart from power port in Raspberry Pi - are required for 3 things:
+
+1. Connecting exfiltrated drive or other device:
+   - USB 3.0 or later is preferred
+   - depends on CPU performance, you may need more than 1 such port (to exfiltrate a few drives at once)
+2. Connecting target drive:
+   - USB 3.0 or later is preferred
+   - for fully concealed use, exfiltration directly to internal memory card ([fallback storage](Data-storage#fallback-storage) mode) may be a better choice - you don't need a sepate USB port then
+3. Connecting external USB [display device](Events-display), eg. BlinkStick Strip - for Raspberry Pi and its clones you will rather use GPIO-based devices, and you won't need this port - but in some case you'll want to use external display instead. USB 2.0 port is enough for this.
+
+
 # Exfiltration to internal memory card - when does it make sense? 
 
 
