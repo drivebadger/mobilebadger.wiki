@@ -116,31 +116,33 @@ Mobile Badger supports 3 types of connectors:
 
 ##### USB:
 - currently supports only [BlinkStick Strip](https://www.blinkstick.com/products/blinkstick-strip) devices, but driver can be easily adapted to other [BlinkStick](https://www.blinkstick.com/) models
-
 - main advantage of USB displays is the possibility of (dis)connecting them during work - so the operator can change display device during exfiltration in progress (eg. from mobile display, to bigger display integrated in car dashboard)
+
 
 ## Native and framebuffer-based drivers
 
+Most display devices has native drivers, which means, that the program "tells" the device eg. to light a specific LED pixel to specific color, or draw a geometric figure (or character) on LCD display.
+
+Some devices however have only [framebuffer](https://en.wikipedia.org/wiki/Framebuffer)-based drivers - they act like monitors showing the image from the HDMI output. Such devices - especially models supporting touch functionality, or at least having some physical buttons - can be a great solution for interactive kiosks (ticket machines, McDonald's ordering machines etc.). But all of them have one major disadvantage: the whole system has to work in graphical mode, with automatic login ad start of the kiosk application.
+
+Mobile Badger works in a different way: fully headless, without any user interface. It detects connected devices using `udevd` and handles them as `systemd` services, completely in background. Nothing is displayed on physical console except for standard Linux logging prompt, so framebuffer-based devices can't work.
+
+That's why Mobile Badger handles framebuffer-based devices in a completely different way:
+- on each change, buffer file with previous content is loaded
+- change is applied to that buffer file and saved again
+- a new image is generated and saved to a file
+- new file is copied to `/dev/fb1` device
+
+This approach works, but is obviously inefficient and slows down the whole Mobile Badger device. Therefore, we generally advise against buying display devices having only framebuffer-based drivers (if you have a native model to choose from).
+
+
+## What if a drive has more than 7..9 partitions?
+
+Mobile Badger supports display devices having from 8 to 10 [slots](#slots), from which slot 0 is reserved for global events - so just 7 to 9 are available for per-partition events (and last slot is shared with events from MTP/PTP devices: phones, tablets, photo cameras etc.).
 
 
 
-Większość wyświetlaczy jest sterowana natywnie, tj. program sterujący bezpośrednio "każe" wyświetlaczowi np. zapalić konkretną diodę LED na konkretną składową kolorów, albo narysować jakąś figurę geometryczną (w tym literę/cyfrę) na wyświetlaczu LCD.
 
-Natomiast niektóre wyświetlacze oparte są na koncepcji bufora ramki obrazu (ang. [framebuffer](https://en.wikipedia.org/wiki/Framebuffer)) - innymi słowy, działają jako monitor, pokazujący obraz z wyjścia HDMI. Wyświetlacze takie - zwłaszcza modele obsługujące dodatkowo dotyk, albo chociaż mające dodatkowe przyciski - są świetnym rozwiązaniem dla tzw. kiosków interaktywnych (biletomatów, interfejsów do zamawiania jedzenia w lokalach typu McDonald itp.). Natomiast mają one jedną zasadniczą wadę: system musi działać w trybie graficznym, z automatycznym logowaniem domyślnego użytkownika po starcie systemu i automatycznym startem aplikacji do obsługi kiosku.
-
-Funkcjonariusz Mobilny działa całkiem inaczej: cały system działa w trybie headless, a więc bez żadnego interfejsu graficznego, w maksymalnie okrojonej wersji, a obsługa podłączanych urządzeń odbywa się całkowicie w tle, za pośrednictwem mechanizmu `systemd`. Przez co wyświetlacze oparte na buforze ramki nie są w stanie normalnie działać.
-
-Dlatego też są obsługiwane w całkiem inny sposób:
-- przy każdej zmianie wyświetlanego obrazu, najpierw odczytywany jest z dysku plik z buforem poprzedniej zawartości
-- zmiana nanoszona jest na ten bufor i ponownie zapisywana do pliku
-- następnie za każdym razem generowany jest nowy obrazek, odwzorowujący całą zawartość ekranu
-- następnie jest on kopiowany z pliku na urządzenie `/dev/fb1`
-
-Takie podejście jak najbardziej działa, natomiast z oczywistych względów jest mało wydajne i spowalnia działanie Funkcjonariusza Mobilnego. Dlatego raczej odradzamy używanie tego typu wyświetlaczy (jeśli masz do wyboru model natywny).
-
-## Co jeśli dysk ma więcej niż 7..9 partycji?
-
-Funkcjonariusz Mobilny obsługuje wyświetlacze mające od 8 do 10 kanałów, z czego kanał 0 jest zarezerwowany dla zdarzeń globalnych - a więc dla zdarzeń per-partycja pozostaje od 7 do 9 kanałów, w tym na ostatnim pokazywane są również zdarzenia związane z urządzeniami MTP i PTP (czyli telefonami, tabletami, aparatami cyfrowymi itp.).
 
 Jeśli podłączony dysk twardy (pen drive itp.) ma więcej niż 7..9 partycji:
 - eksfiltracja wszystkich partycji będzie działać dokładnie tak samo, niezależnie od ich ilości
