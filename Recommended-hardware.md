@@ -65,6 +65,8 @@ Good choice, if:
 - comparing to NEO2: no LCD display, no buttons, no mini-jack sound output, plastic case instead of aluminum (but still good quality)
 - price [below $100](https://kamami.pl/nano-pi-board/580478-nanopi-neo3-minikomputer-z-procesorem-rockchip-rk3328-i-2gb-ram.html)
 
+Good choice, if you can't entirely hide your activities, and instead want to disguise them to prevent raising questions - eg. use one of [BlinkStick display device](https://www.blinkstick.com/), built into some bigger construction, like police car dashboard.
+
 <img src="https://kamami.pl/72356-thickbox_default/nanopi-neo3-minikomputer-z-procesorem-rockchip-rk3328-i-2gb-ram.jpg" width="350">
 
 
