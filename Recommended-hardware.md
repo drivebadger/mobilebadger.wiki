@@ -30,7 +30,7 @@ There are 8 key factors, that you should consider:
 If you plan to work fully concealed (and also mobile), laptop - even small and lightweight - won't be an optimal choice. What you're looking for is [Raspberry Pi platform](https://www.raspberrypi.com/products/) - both original and its various clones.
 
 - by choosing original Raspberry Pi, you gain easy replaceability (these devices are wide known and used, easy to buy and replace, and subsequent versions are backwards compatible)
-- by choosing clones (and there are lots of them) you can gain some particular advantages: smaller size, better performance, integrated GSM modem etc. - but also you you risk its inaccessibility in stores in the future, mixed with no full compatibility (which means that your application might need changes, or even redesign in the future)
+- by choosing clones (and there are lots of them) you can gain some particular advantages: smaller size, better performance, integrated GSM modem etc. - but also you you risk its inaccessibility in stores in the future, mixed with compatibility problems (which means that your application might need changes, or even redesign in the future)
 
 As for Mobile Badger and concealed use, **Raspberry Pi 4 won't be a good choice**, since it suffers 2 problems:
 - overheating, especially during heavy load (passive cooling is not enough, standard 30mm fan is noisy and still enough only in cooled rooms)
