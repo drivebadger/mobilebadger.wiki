@@ -125,13 +125,13 @@ Most display devices has native drivers, which means, that the program "tells" t
 
 Some devices however have only [framebuffer](https://en.wikipedia.org/wiki/Framebuffer)-based drivers - they act like monitors showing the image from the HDMI output. Such devices - especially models supporting touch functionality, or at least having some physical buttons - can be a great solution for interactive kiosks (ticket machines, McDonald's ordering machines etc.). But all of them have one major disadvantage: the whole system has to work in graphical mode, with automatic login ad start of the kiosk application.
 
-Mobile Badger works in a different way: fully headless, without any user interface. It detects connected devices using `udevd` and handles them as `systemd` services, completely in background. Nothing is displayed on physical console except for standard Linux logging prompt, so framebuffer-based devices can't work.
+Mobile Badger works in a different way: fully headless, without any user interface. It detects connected devices using `udevd` and handles them as `systemd` ephemeral services, completely in background. Nothing is displayed on physical console, except for standard Linux logging prompt, so framebuffer-based devices can't work.
 
 That's why Mobile Badger handles framebuffer-based devices in a completely different way:
 - on each change, buffer file with previous content is loaded
 - change is applied to that buffer file and saved again
-- a new image is generated and saved to a file
-- new file is copied to `/dev/fb1` device
+- new image is generated and saved to a file
+- new image file is copied to `/dev/fb1` device
 
 This approach works, but is obviously inefficient and slows down the whole Mobile Badger device. Therefore, we generally advise against buying display devices having only framebuffer-based drivers (if you have a native model to choose from).
 
@@ -140,24 +140,22 @@ This approach works, but is obviously inefficient and slows down the whole Mobil
 
 Mobile Badger supports display devices having from 8 to 10 [slots](#slots), from which slot 0 is reserved for global events - so just 7 to 9 are available for per-partition events (and last slot is shared with events from MTP/PTP devices: phones, tablets, photo cameras etc.).
 
+If you connected a hard drive (or even pen drive) that has more than 7..9 partitions:
+- all partitions will be exfiltrated
+- partitions 8..10 and upper just won't be handled in any way on display (and thus will be exfiltrated silently)
 
 
+## What if you connect many drives simultaneously?
+
+Mobile Badger can exfiltrate many drives simultaneously - the only limitation is physical performance (CPU speed, enough RAM) of your [chosen hardware platform](Recommended-hardware#key-factors-for-choosing-the-best-hardware).
+
+However, event display interface supports only partition numbers, without drive identifiers - so if you connect many drives simultaneously, then events from different drives will mix up on the display device, which probably will be confusing, since you won't be sure, which operations really finished, and which are still in progress.
 
 
-Jeśli podłączony dysk twardy (pen drive itp.) ma więcej niż 7..9 partycji:
-- eksfiltracja wszystkich partycji będzie działać dokładnie tak samo, niezależnie od ich ilości
-- partycje o numerach od 8..10 wzwyż po prostu nie będą w żaden sposób obsługiwane przez wyświetlacz
+## What if you connect many MTP/PTP devices simultaneously?
 
-## Co jeśli podłączymy kilka dysków jednocześnie?
+Mobile Badger can exfiltrate many [MTP](https://en.wikipedia.org/wiki/Media_Transfer_Protocol) and [PTP](https://en.wikipedia.org/wiki/Picture_Transfer_Protocol) devices simultaneously - at least theoretically, since some devices implement MTP/PTP protocols in non-standard way, which can sometimes result in blocking the whole interface. Nevertheless, it is always possible at least to connect 1 MTP and 1 PTP device at the same time.
 
-Funkcjonariusz Mobilny może eksfiltrować wiele urządzeń typu USB Mass Storage jednocześnie - jedynym ograniczeniem jest fizyczna wydajność urządzenia, do którego są one podłączane.
+However, event display interface supports all MTP/PTP exfiltration operation on last slot only - so if you connect more than 1 such device, then events from different devices will mix up, which probably will be confusing, since you won't be sure, which operation(s) really finished, and which are still in progress.
 
-Natomiast interfejs do obsługi wyświetlaczy obsługuje tylko numery partycji, bez identyfikatorów dysków - więc jeśli podłączysz ich kilka jednocześnie, zdarzenia dotyczące partycji na różnych dyskach "pomieszają się" na wyświetlaczu, co może skutkować wprowadzaniem Cię w błąd co do stanu operacji - np. eksfiltracja partycji 2 na dysku 1 się już zakończyła, więc dioda na kanale 2 zgasła - ale eksfiltracja partycji 2 na dysku 2 nadal trwa i nie jest to w żaden sposób sygnalizowane.
-
-## Co jeśli podłączymy kilka urządzeń MTP/PTP jednocześnie?
-
-Funkcjonariusz Mobilny obsługuje wiele jednocześnie podłączonych urządzeń [MTP](https://en.wikipedia.org/wiki/Media_Transfer_Protocol) i [PTP](https://en.wikipedia.org/wiki/Picture_Transfer_Protocol) - przynajmniej teoretycznie, gdyż różne urządzenia w bardzo różny sposób implementują protokoły MTP i PTP, w konsekwencji niektóre urządzenia blokują cały protokół. Niemniej jednak, zawsze możliwe jest jednoczesne podłączenie przynajmniej po jednym urządzeniu obu tych typów.
-
-Natomiast interfejs do obsługi wyświetlaczy obsługuje wszystkie takie urządzenia na jednym (ostatnim dostępnym) kanale - więc jeśli podłączysz ich kilka jednocześnie, zdarzenia dotyczące poszczególnych urządzeń "pomieszają się" na wyświetlaczu, co może skutkować wprowadzaniem Cię w błąd co do stanu operacji.
-
-Podobnie w przypadku jednoczesnej eksfiltracji urządzeń MTP/PTP i dysku twardego mającego od 8..10 partycji wzwyż - zdarzenia "pomieszają się" na wyświetlaczu, natomiast same operacje będą prowadzone bez żadnych komplikacji.
+Similarly, in case of simultaneous exfiltration of MTP/PTP devices and a drive with more than 7..9 partitions - events will mix up on the display (while exfiltration processes will be carried out without any complications).
