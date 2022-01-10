@@ -54,9 +54,16 @@ Above we stated that you need at least 2 working USB ports. In fact, the exact n
 
 # Exfiltration to internal memory card - when does it make sense? 
 
-Both Raspberry Pi platform and its clones (including NanoPi) use MicroSD memory cards to store the main filesystem. Mobile Badger can [save exfiltrated data](Data-storage) either to external target drive, or internal memory card (this mode is called ["fallback storage"](Data-storage#fallback-storage)).
+Both Raspberry Pi platform and its clones (including NanoPi) use MicroSD memory cards to store the main filesystem. Mobile Badger can [save exfiltrated data](Data-storage) either to external target drive, or internal memory card (this mode is called "fallback storage").
 
+Functionally, using internal memory card is better in 3 cases:
+- in fully concealed use, when you need to minimize and hide all your equipment, however you have a lot of time and the exfiltration process can take much longer
+- when you need to minimize the power usage (eg. you have a very weak power bank or power supply)
+- as spare storage, in case you have no more space on target drives, or target drives failed, were lost etc.
 
+The biggest problem with memory cards is their low write performance, combined with relatively low durability. So you should consider all 3 above cases as emergency situations only: you definitely should be prepared, but in normal circumstances you should use external SSD drive(s).
+
+On the other hand, in full stationary or laptop mode, when you boot your computer from SSD drive (not a memory card), then fallback storage mode is absolutely safe to use. Just remember that you need to reserve around 3-4 GB for all system data, caches, logs etc.
 
 
 # Recommended models
