@@ -93,3 +93,69 @@ Per-partition events (slots 1 to 7..9):
 - `operation_finished` - partition exfiltration is done
 
 This way, if you connect a modern Windows drive with many hidden/recovery/reserved partitions, you will always properly see, which operations are done, and which are still in progress.
+
+
+# Technical aspects
+
+## Connectors and compatibility
+
+Mobile Badger supports 3 types of connectors:
+
+##### [GPIO for Raspberry Pi](https://projects.raspberrypi.org/en/projects/physical-computing/1):
+- 40-pin connector, placed along the top edge of the board
+- includes 3 different interfaces: I2C, SPI and UART
+- compatible with all Raspberry Pi models since B+, and with various clones (unfortunately except NanoPi)
+- most supported display devices use this connector
+- Raspberry Pi boards are sold in 2 version: with or without soldered GPIO connector (pay attention, which version you're buying)
+
+##### [GPIO for NanoPi NEO/NEO2](http://wiki.friendlyarm.com/wiki/index.php/WiringNP:_NanoPi_NEO/NEO2/Air_GPIO_Programming_with_C):
+- 24-pin connector
+- similar idea to GPIO connector for Raspberry Pi, but not compatible
+- compatible only at Python level, using RPi.GPIO library (NanoPi has a [dedicated version](http://wiki.friendlyarm.com/wiki/index.php/RPi.GPIO_:_NanoPi_NEO/NEO2/Air_GPIO_Programming_with_Python))
+- currently used only by BakeBit NanoHat OLED device, integrated with [recommended](Recommended-hardware#for-fully-concealed-use-nanopi-neo2--bakebit-nanohat-oled) NanoPi-NEO2 board
+
+##### USB:
+- currently supports only [BlinkStick Strip](https://www.blinkstick.com/products/blinkstick-strip) devices, but driver can be easily adapted to other [BlinkStick](https://www.blinkstick.com/) models
+
+- main advantage of USB displays is the possibility of (dis)connecting them during work - so the operator can change display device during exfiltration in progress (eg. from mobile display, to bigger display integrated in car dashboard)
+
+## Native and framebuffer-based drivers
+
+
+
+
+Większość wyświetlaczy jest sterowana natywnie, tj. program sterujący bezpośrednio "każe" wyświetlaczowi np. zapalić konkretną diodę LED na konkretną składową kolorów, albo narysować jakąś figurę geometryczną (w tym literę/cyfrę) na wyświetlaczu LCD.
+
+Natomiast niektóre wyświetlacze oparte są na koncepcji bufora ramki obrazu (ang. [framebuffer](https://en.wikipedia.org/wiki/Framebuffer)) - innymi słowy, działają jako monitor, pokazujący obraz z wyjścia HDMI. Wyświetlacze takie - zwłaszcza modele obsługujące dodatkowo dotyk, albo chociaż mające dodatkowe przyciski - są świetnym rozwiązaniem dla tzw. kiosków interaktywnych (biletomatów, interfejsów do zamawiania jedzenia w lokalach typu McDonald itp.). Natomiast mają one jedną zasadniczą wadę: system musi działać w trybie graficznym, z automatycznym logowaniem domyślnego użytkownika po starcie systemu i automatycznym startem aplikacji do obsługi kiosku.
+
+Funkcjonariusz Mobilny działa całkiem inaczej: cały system działa w trybie headless, a więc bez żadnego interfejsu graficznego, w maksymalnie okrojonej wersji, a obsługa podłączanych urządzeń odbywa się całkowicie w tle, za pośrednictwem mechanizmu `systemd`. Przez co wyświetlacze oparte na buforze ramki nie są w stanie normalnie działać.
+
+Dlatego też są obsługiwane w całkiem inny sposób:
+- przy każdej zmianie wyświetlanego obrazu, najpierw odczytywany jest z dysku plik z buforem poprzedniej zawartości
+- zmiana nanoszona jest na ten bufor i ponownie zapisywana do pliku
+- następnie za każdym razem generowany jest nowy obrazek, odwzorowujący całą zawartość ekranu
+- następnie jest on kopiowany z pliku na urządzenie `/dev/fb1`
+
+Takie podejście jak najbardziej działa, natomiast z oczywistych względów jest mało wydajne i spowalnia działanie Funkcjonariusza Mobilnego. Dlatego raczej odradzamy używanie tego typu wyświetlaczy (jeśli masz do wyboru model natywny).
+
+## Co jeśli dysk ma więcej niż 7..9 partycji?
+
+Funkcjonariusz Mobilny obsługuje wyświetlacze mające od 8 do 10 kanałów, z czego kanał 0 jest zarezerwowany dla zdarzeń globalnych - a więc dla zdarzeń per-partycja pozostaje od 7 do 9 kanałów, w tym na ostatnim pokazywane są również zdarzenia związane z urządzeniami MTP i PTP (czyli telefonami, tabletami, aparatami cyfrowymi itp.).
+
+Jeśli podłączony dysk twardy (pen drive itp.) ma więcej niż 7..9 partycji:
+- eksfiltracja wszystkich partycji będzie działać dokładnie tak samo, niezależnie od ich ilości
+- partycje o numerach od 8..10 wzwyż po prostu nie będą w żaden sposób obsługiwane przez wyświetlacz
+
+## Co jeśli podłączymy kilka dysków jednocześnie?
+
+Funkcjonariusz Mobilny może eksfiltrować wiele urządzeń typu USB Mass Storage jednocześnie - jedynym ograniczeniem jest fizyczna wydajność urządzenia, do którego są one podłączane.
+
+Natomiast interfejs do obsługi wyświetlaczy obsługuje tylko numery partycji, bez identyfikatorów dysków - więc jeśli podłączysz ich kilka jednocześnie, zdarzenia dotyczące partycji na różnych dyskach "pomieszają się" na wyświetlaczu, co może skutkować wprowadzaniem Cię w błąd co do stanu operacji - np. eksfiltracja partycji 2 na dysku 1 się już zakończyła, więc dioda na kanale 2 zgasła - ale eksfiltracja partycji 2 na dysku 2 nadal trwa i nie jest to w żaden sposób sygnalizowane.
+
+## Co jeśli podłączymy kilka urządzeń MTP/PTP jednocześnie?
+
+Funkcjonariusz Mobilny obsługuje wiele jednocześnie podłączonych urządzeń [MTP](https://en.wikipedia.org/wiki/Media_Transfer_Protocol) i [PTP](https://en.wikipedia.org/wiki/Picture_Transfer_Protocol) - przynajmniej teoretycznie, gdyż różne urządzenia w bardzo różny sposób implementują protokoły MTP i PTP, w konsekwencji niektóre urządzenia blokują cały protokół. Niemniej jednak, zawsze możliwe jest jednoczesne podłączenie przynajmniej po jednym urządzeniu obu tych typów.
+
+Natomiast interfejs do obsługi wyświetlaczy obsługuje wszystkie takie urządzenia na jednym (ostatnim dostępnym) kanale - więc jeśli podłączysz ich kilka jednocześnie, zdarzenia dotyczące poszczególnych urządzeń "pomieszają się" na wyświetlaczu, co może skutkować wprowadzaniem Cię w błąd co do stanu operacji.
+
+Podobnie w przypadku jednoczesnej eksfiltracji urządzeń MTP/PTP i dysku twardego mającego od 8..10 partycji wzwyż - zdarzenia "pomieszają się" na wyświetlaczu, natomiast same operacje będą prowadzone bez żadnych komplikacji.
