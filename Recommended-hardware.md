@@ -54,6 +54,10 @@ Above we stated that you need at least 2 working USB ports. In fact, the exact n
 
 # Exfiltration to internal memory card - when does it make sense? 
 
+Both Raspberry Pi platform and its clones (including NanoPi) use MicroSD memory cards to store the main filesystem. Mobile Badger can [save exfiltrated data](Data-storage) either to external target drive, or internal memory card (this mode is called ["fallback storage"](Data-storage#fallback-storage)).
+
+
+
 
 # Recommended models
 
