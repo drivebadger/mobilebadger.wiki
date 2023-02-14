@@ -103,7 +103,7 @@ Good choice, if:
 
 Good choice, if you can't entirely hide your activities, and instead want to disguise them to prevent raising questions - eg. use one of [BlinkStick display device](https://www.blinkstick.com/), built into some bigger construction, like police car dashboard.
 
-<img src="https://cdn1.botland.com.pl/91705-pdt_540/nanopi-neo3-lts-rk3328-quad-core-13-ghz-2gb-ram-z-obudowa-i-radiatorem.jpg" width="350">
+<img src="https://cdn1.botland.com.pl/91705-pdt_540/nanopi-neo3-lts-rk3328-quad-core-13-ghz-2gb-ram-z-obudowa-i-radiatorem.jpg" width="200">
 
 
 ## For mobile, but explicit use: Raspberry Pi 400
